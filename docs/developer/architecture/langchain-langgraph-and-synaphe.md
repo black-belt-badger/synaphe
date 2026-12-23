@@ -4,7 +4,7 @@ Consider a filing analysis application. It fetches a filing from EDGAR, asks Oll
 
 The upstream observations below refer to LangChain.js at `1c9a22ed` and LangGraph.js at `bb9e12c7`. The Synaphe interfaces and guarantees are design candidates. The [architecture overview](README.md) contains the proposed runtime, dependency and approval diagrams.
 
-## Who calls whom in the TypeScript libraries?
+## 1. How LangChain and LangGraph execute an application
 
 An application can construct a graph directly, invoke a ready-made agent, or invoke an agent from one node of a larger graph. In the ready-made case, LangChain builds the graph and LangGraph runs it. This sequence shows one possible turn through the loop. Checkpoint calls are shown schematically.
 
@@ -53,7 +53,7 @@ The agent constructs a StateGraph, registers its nodes, passes the configured ch
 
 A model node binds tools and invokes the model. A tool node dispatches to the selected tool. A hand-written graph node could instead call the Ollama client directly, query EDGAR, or run a pure calculation. SQLite is one saver choice alongside PostgreSQL and in-memory implementations. [Model node](https://github.com/langchain-ai/langchainjs/blob/1c9a22edc8b858f602abde5a914a867b334af1c8/libs/langchain/src/agents/nodes/AgentNode.ts#L403) · [Tool dispatch](https://github.com/langchain-ai/langchainjs/blob/1c9a22edc8b858f602abde5a914a867b334af1c8/libs/langchain/src/agents/nodes/ToolNode.ts#L410) · [Checkpoint reads and writes](https://github.com/langchain-ai/langgraphjs/blob/bb9e12c706d215198d4d77c400da400bc737f8e7/libs/langgraph-core/src/pregel/loop.ts#L993)
 
-## Package dependencies tell a different part of the story
+## 2. Where the upstream libraries share dependencies
 
 Here an arrow means that a package declares a dependency or peer dependency. The diagram shows the relevant subset.
 
@@ -73,9 +73,75 @@ flowchart TD
 
 LangGraph can run independently of the high-level agent package. Its graph and execution machinery use shared runnable, callback, stream and tracing facilities from the core package. Its prebuilt tool node also imports message and tool types. This is a reasonable trade-off for an integrated AI ecosystem. Shared types let a model, tool and graph work together with little translation. A general-purpose workflow engine has a different reuse test: could a team run an FX workflow without importing concepts such as a tool call or a chat message? [Runtime imports](https://github.com/langchain-ai/langgraphjs/blob/bb9e12c706d215198d4d77c400da400bc737f8e7/libs/langgraph-core/src/pregel/index.ts) · [Prebuilt tool node](https://github.com/langchain-ai/langgraphjs/blob/bb9e12c706d215198d4d77c400da400bc737f8e7/libs/langgraph-core/src/prebuilt/tool_node.ts) · [Graph manifest](https://github.com/langchain-ai/langgraphjs/blob/bb9e12c706d215198d4d77c400da400bc737f8e7/libs/langgraph-core/package.json)
 
-## Which boundaries should Synaphe enforce?
+| Upstream design choice | What Synaphe should investigate |
+|---|---|
+| Shared runnable, streaming and tracing abstractions | Can an FX workflow import only execution concepts and still use the same runtime as an agent? |
+| Prebuilt agent and tool nodes | Can the agent layer supply all AI-specific nodes through ordinary functions? |
+| Common model interfaces | Which operations preserve provider semantics, and which deserve a typed native operation? |
+| Checkpointing coordinated with execution | Which decisions can be tested as pure transitions, and which guarantees require a storage protocol? |
+| Agent construction on a particular runtime | Can the agent describe decisions using public workflow primitives that applications can also use directly? |
+
+## 3. The proposed layered hexagonal architecture
 
 Putting providers above the application and databases below it is a useful drawing convention. Both are external systems. The architectural decision is which component owns each port and which component supplies an adapter. Application assembly can import the agent library, runtime and concrete adapters while the business rules remain pure. [Ports and adapters](https://alistair.cockburn.us/hexagonal-architecture/)
+
+The layers below show runtime collaboration. Providers and external services sit above the application, storage below it. A CLI, HTTP handler or test driver enters through the same use case. A line from a port to an adapter means that assembly supplied that implementation. The source dependencies for those calls appear in section 6.
+
+```mermaid
+flowchart TB
+    subgraph External["External providers and services"]
+      O[Ollama]
+      A[Anthropic]
+      I[OpenAI]
+      E[SEC EDGAR]
+    end
+    subgraph Clients["Outbound service adapters"]
+      OC[Ollama client]
+      AC[Anthropic client]
+      IC[OpenAI client]
+      EC[EDGAR client]
+    end
+    subgraph Inside["Application and libraries"]
+      direction TB
+      Entry[Use case entry point] --> Domain[Application policy and domain rules]
+      Domain --> Agent[Agent behaviour]
+      Domain --> Engine[Workflow runtime]
+      Agent -->|describes a workflow| Engine
+      Engine -->|dispatches an action| Handler[Application action interpreter]
+      Engine --> Pure[Pure workflow transitions]
+      Handler --> Model[Model port]
+      Handler --> Filing[Filing retrieval port]
+      Handler --> Records[Domain repository port]
+      Engine --> Saver[Checkpoint port]
+    end
+    subgraph Adapters["Outbound storage adapters"]
+      SC[SQLite checkpoint adapter]
+      PC[PostgreSQL checkpoint adapter]
+      PR[PostgreSQL research repository]
+      ER[Event store repository]
+    end
+    subgraph Storage["External storage"]
+      S[(SQLite)]
+      P[(PostgreSQL)]
+      ES[(Event store)]
+    end
+    Driver[CLI / HTTP / test driver] --> Entry
+    Model --> OC --> O
+    Model --> AC --> A
+    Model --> IC --> I
+    Filing --> EC --> E
+    Saver --> SC --> S
+    Saver --> PC --> P
+    Records --> PR --> P
+    Records --> ER --> ES
+```
+
+The proposed separation can be exercised with four concrete decisions.
+
+1. **The engine owns execution.** State transitions, scheduling, suspension, retries and recovery also apply to a settlement process, release pipeline or insurance claim. Their implementations need no representation of tokens, prompts or tools.
+2. **The agent owns the model loop.** It supplies messages and tool descriptions, interprets a model response, and decides when the loop has finished. The application can configure durable execution without passing a database connection to that decision function.
+3. **The application owns business meaning.** For EDGAR research it chooses the filing, defines a satisfactory analysis, requires a reviewer where appropriate, and decides which approved output to retain or publish. A model proposing publication is only one input to that policy.
+4. **Each persistence contract has an owner.** The runtime must recover pending work. The agent may recall context. The domain must retain an approved record. A deployment can place them in one database while testing and evolving each contract independently.
 
 | Component | Responsibility and reason for the boundary |
 |---|---|
@@ -97,7 +163,7 @@ Strict separation is valuable between a consumer and concrete infrastructure. Re
 
 One PostgreSQL deployment could serve all three. Separate interfaces let a test replace the checkpointer with an in-memory implementation while still exercising domain persistence. A provider-issued conversation identifier also has a different lifetime and owner from a local run identifier.
 
-## Three application shapes
+## 4. Three ways an application can use the libraries
 
 ```mermaid
 flowchart LR
@@ -120,7 +186,7 @@ flowchart LR
 
 The FX application chooses each transition. In the agent loop, a model chooses among tools registered by the application. In the research application, deterministic rules control most transitions and delegate analysis to an agent. The last case tests composability: an inner agent may itself suspend, fail or request a tool while the outer workflow retains authority over publication.
 
-## A Haskell sketch
+## 5. Expressing the boundaries in Haskell
 
 Ordinary sum types and functions are sufficient to explore the boundary. These signatures illustrate the proposal and do not describe an exported package API.
 
@@ -160,7 +226,7 @@ data ResearchAction
 
 These illustrate separate domain vocabularies. The runtime can be shared across them. The model interpreter can use the existing Ollama client, while an EDGAR interpreter retrieves a filing without passing through a model API.
 
-### One repository, possible future packages
+## 6. Proposed package dependency structure
 
 | Candidate module or package | Responsibility | Depends on |
 |---|---|---|
@@ -171,9 +237,30 @@ These illustrate separate domain vocabularies. The runtime can be shared across 
 | Provider adapters | Ollama initially, with other providers chosen from research | Agent interfaces and native clients |
 | Research demo | Assemble filing retrieval, analysis, approval and persistence | EDGAR client, provider adapter, agent, runtime and concrete storage |
 
+Each arrow below is a proposed compile-time dependency. Names label candidate modules or future packages. The checkpoint contract belongs with the workflow types. The model contract belongs with the agent types. Concrete adapters import the relevant contract, and the application’s assembly code chooses the adapters.
+
+```mermaid
+flowchart BT
+    Demo[research-demo] --> Agent[agent-core]
+    Demo --> Runtime[workflow-runtime]
+    Demo --> SQLite[workflow-sqlite]
+    Demo --> Ollama[agent-ollama]
+    Demo --> Edgar[edgar-client]
+    Agent --> Core[workflow-core]
+    Runtime --> Core
+    SQLite --> Core
+    Postgres[workflow-postgres] --> Core
+    Ollama --> Agent
+    Anthropic[agent-anthropic] --> Agent
+    OpenAI[agent-openai] --> Agent
+    Ollama --> Client[ollama-client]
+```
+
+For example, the runtime calls a supplied checkpoint operation, even though its package imports only the interface in workflow-core. The SQLite implementation also imports workflow-core. Switching the research demo to PostgreSQL changes its assembly dependencies. The pure transition and the model/tool loop keep their signatures. The same reasoning lets an application replace a remote provider with a deterministic test interpreter.
+
 Start with modules in Synaphe. An eventual split into a general workflow project and an agent framework becomes worthwhile if applications independently use, test and release them. The FX and EDGAR examples give us two distinct ways to test that assumption.
 
-## Recovery semantics and formal modelling
+## 7. Modelling recovery with Quint or TLA+
 
 Consider an FX order. The exchange accepts submission. The worker crashes before recording acceptance. A replacement worker restores a checkpoint in which submission is still pending. Retrying can create a second order. An analogous failure can duplicate publication of approved research. A checkpoint alone cannot resolve whether an external system acted. The external service’s deduplication contract, the stability of the action ID, and the lifetime of that ID all matter. [Upstream interrupt and replay guidance](https://docs.langchain.com/oss/javascript/langgraph/interrupts)
 
@@ -206,7 +293,7 @@ stateDiagram-v2
 
 Use Quint to state the storage and scheduling assumptions and explore small executions with two workers. Retain the bounds, commands and counterexamples. A trace that exhibits duplicate execution can become a regression fixture for an interpreter that promises receiver-side deduplication. [Quint](https://quint.sh/) · [Model issue](https://github.com/black-belt-badger/synaphe/issues/3)
 
-## Turning upstream research into implementation evidence
+## 8. Using Nanolize to inform the design
 
 ```mermaid
 flowchart TD
@@ -227,3 +314,10 @@ Use Nanolize to map capabilities and dependencies, freeze behaviour checks again
 For LangGraph, trace interrupts, strict resume, SQLite checkpointing, concurrent work, merge rules and retries. For LangChain, trace a complete model/tool loop and compare provider boundaries. OpenAI Responses can continue from a provider response ID. Anthropic emits distinct thinking and signature events and accepts cache controls at different request boundaries. Compare the native exchange, the adapter’s transformation and the result accessible to the application. Local Ollama gives us a live case and recorded exchanges make the other mappings reproducible. [LangGraph research](https://github.com/black-belt-badger/synaphe/issues/2) · [LangChain research](https://github.com/black-belt-badger/synaphe/issues/1) · [Responses adapter](https://github.com/langchain-ai/langchainjs/blob/1c9a22edc8b858f602abde5a914a867b334af1c8/libs/providers/langchain-openai/src/chat_models/responses.ts) · [Anthropic stream events](https://github.com/langchain-ai/langchainjs/blob/1c9a22edc8b858f602abde5a914a867b334af1c8/libs/providers/langchain-anthropic/src/utils/stream_events.ts)
 
 For each behaviour, decide whether to adopt it, change it deliberately, or leave it outside scope. Capture the reason alongside a language-independent fixture. Run the same scenario through TypeScript, a prospective Java reference and Haskell. The initial end-to-end criterion is a filing analysis that survives restart while waiting for approval and applies a documented policy if publication succeeds just before a crash.
+
+
+### Architectural recommendation
+
+Develop two independently usable capabilities in one Synaphe repository. The first is a durable, general-purpose functional workflow engine with pure transitions, configurable persistence, effect interpreters and specified recovery semantics. Demonstrate it with the FX lifecycle. The second is an agent framework expressed using that engine, with provider-specific integrations, structured output, tools, human intervention and composable agents. Demonstrate it with local Ollama and EDGAR.
+
+A later repository split would be justified if the workflow engine becomes useful and releasable on its own. Until then, evolve the module boundaries together. The architectural test is whether the same execution and recovery rules serve both demonstrations while each application retains control of its business decisions.
