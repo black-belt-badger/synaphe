@@ -1,0 +1,48 @@
+cabal-version: 1.12
+
+-- This file has been generated from package.yaml by hpack version 0.39.6.
+--
+-- see: https://github.com/sol/hpack
+
+name:           synaphe
+version:        0.1.0.0
+synopsis:       Durable workflows and AI agent orchestration
+homepage:       https://github.com/black-belt-badger/synaphe#readme
+bug-reports:    https://github.com/black-belt-badger/synaphe/issues
+license:        MIT
+license-file:   LICENSE
+build-type:     Simple
+
+source-repository head
+  type: git
+  location: https://github.com/black-belt-badger/synaphe
+
+library
+  exposed-modules:
+      Synaphe
+  other-modules:
+      Paths_synaphe
+  hs-source-dirs:
+      src
+  ghc-options: -Wall -Werror
+  build-depends:
+      base >=4.20 && <5
+  default-language: Haskell2010
+
+test-suite synaphe-spec
+  type: exitcode-stdio-1.0
+  main-is: Spec.hs
+  other-modules:
+      ReplaySpec
+      Paths_synaphe
+  hs-source-dirs:
+      test
+  ghc-options: -Wall -Werror
+  build-tool-depends:
+      hspec-discover:hspec-discover
+  build-depends:
+      QuickCheck
+    , base >=4.20 && <5
+    , hspec
+    , synaphe
+  default-language: Haskell2010
