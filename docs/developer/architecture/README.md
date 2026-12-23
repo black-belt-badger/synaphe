@@ -2,6 +2,8 @@
 
 Proposed design, December 2026. A workflow describes how state changes. An agent is a workflow in which a model can propose the next action. The application owns the use case, business data and authority to execute that action.
 
+Read the [full architectural analysis](langchain-langgraph-and-synaphe.md) for the upstream call paths, design rationale, Haskell sketches and verification strategy.
+
 ## Ports and runtime calls
 
 Arrows below show runtime calls. The application assembles concrete adapters. An adapter implements the interface owned by its consumer.
