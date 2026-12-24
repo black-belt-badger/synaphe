@@ -1,8 +1,32 @@
 # Synaphe architecture
 
-Proposed design, December 2026. A workflow describes how state changes. An agent is a workflow in which a model can propose the next action. The application owns the use case, business data and authority to execute that action.
+The repository split was agreed on 25 December 2026. Runtime behaviour below is proposed. A workflow describes how state changes. An agent is a workflow in which a model can propose the next action. The application owns the use case, business data and authority to execute that action.
 
 Read the [full architectural analysis](langchain-langgraph-and-synaphe.md) for the upstream call paths, design rationale, Haskell sketches and verification strategy.
+
+## Repository ownership
+
+| Repository | Responsibility |
+| --- | --- |
+| [synaphe](https://github.com/black-belt-badger/synaphe) | Workflow decisions, scheduling, suspension, recovery, checkpoint contract and Quint models |
+| [synaphe-ai](https://github.com/black-belt-badger/synaphe-ai) | Agent behaviour, model and memory interfaces, tool requests and provider adapters |
+| [synaphe-persistence](https://github.com/black-belt-badger/synaphe-persistence) | Checkpoint storage implementations and adapter conformance tests |
+| [synaphe-demo](https://github.com/black-belt-badger/synaphe-demo) | Executables, application policy, business records and integration examples |
+
+Each repository builds independently today. This diagram shows the intended dependencies once the libraries expose usable APIs. Arrows point from consumers to dependencies.
+
+```mermaid
+flowchart BT
+    Demo[synaphe-demo] --> AI[synaphe-ai]
+    Demo --> Store[synaphe-persistence]
+    Demo --> Engine[synaphe]
+    AI --> Engine
+    Store --> Engine
+    AI --> Ollama[ollama-client]
+    Demo --> Edgar[sec-edgar-client]
+```
+
+The FX example should run with the engine alone. The local agent adds AI and Ollama with no durable store. The EDGAR application combines all three libraries to test approval across a restart. The application supplies the adapters and owns the decision to publish.
 
 ## Ports and runtime calls
 
@@ -43,7 +67,7 @@ flowchart BT
     Runtime --> Port
 ```
 
-These boxes are logical modules within one initial repository. The workflow core can execute a deterministic FX request-for-quote, quote, order and execution cycle. Applications may use the agent loop alone or embed it as a step in an explicitly routed workflow.
+The core, runtime and checkpoint port live in `synaphe`. The agent and provider adapter belong to `synaphe-ai`, the SQLite adapter to `synaphe-persistence`, and application assembly to `synaphe-demo`. The workflow core can execute a deterministic FX request-for-quote, quote, order and execution cycle. Applications may use the agent loop alone or embed it as a step in an explicitly routed workflow.
 
 ## Approval and recovery
 

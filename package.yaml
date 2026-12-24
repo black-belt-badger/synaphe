@@ -2,7 +2,7 @@ name: synaphe
 version: 0.1.0.0
 license: MIT
 github: black-belt-badger/synaphe
-synopsis: Durable workflows and AI agent orchestration
+synopsis: General-purpose durable workflow engine for Haskell
 dependencies:
   - base >= 4.20 && < 5
 ghc-options: -Wall -Werror
