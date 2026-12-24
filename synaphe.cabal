@@ -6,7 +6,7 @@ cabal-version: 1.12
 
 name:           synaphe
 version:        0.1.0.0
-synopsis:       Durable workflows and AI agent orchestration
+synopsis:       General-purpose durable workflow engine for Haskell
 homepage:       https://github.com/black-belt-badger/synaphe#readme
 bug-reports:    https://github.com/black-belt-badger/synaphe/issues
 license:        MIT

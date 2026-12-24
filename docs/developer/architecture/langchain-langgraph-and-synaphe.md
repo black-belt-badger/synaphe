@@ -226,7 +226,16 @@ data ResearchAction
 
 These illustrate separate domain vocabularies. The runtime can be shared across them. The model interpreter can use the existing Ollama client, while an EDGAR interpreter retrieves a filing without passing through a model API.
 
-## 6. Proposed package dependency structure
+## 6. Repository ownership and proposed packages
+
+| Repository | Responsibility |
+| --- | --- |
+| [synaphe](https://github.com/black-belt-badger/synaphe) | Workflow decisions, scheduling, suspension, recovery, checkpoint contract and Quint models |
+| [synaphe-ai](https://github.com/black-belt-badger/synaphe-ai) | Agent behaviour, model and memory interfaces, tool requests and provider adapters |
+| [synaphe-persistence](https://github.com/black-belt-badger/synaphe-persistence) | Checkpoint storage implementations and adapter conformance tests |
+| [synaphe-demo](https://github.com/black-belt-badger/synaphe-demo) | Executables, application policy, business records and integration examples |
+
+The repositories are established. The following packages are candidates within them. Each scaffold currently builds on its own.
 
 | Candidate module or package | Responsibility | Depends on |
 |---|---|---|
@@ -258,7 +267,7 @@ flowchart BT
 
 For example, the runtime calls a supplied checkpoint operation, even though its package imports only the interface in workflow-core. The SQLite implementation also imports workflow-core. Switching the research demo to PostgreSQL changes its assembly dependencies. The pure transition and the model/tool loop keep their signatures. The same reasoning lets an application replace a remote provider with a deterministic test interpreter.
 
-Start with modules in Synaphe. An eventual split into a general workflow project and an agent framework becomes worthwhile if applications independently use, test and release them. The FX and EDGAR examples give us two distinct ways to test that assumption.
+A provider adapter can become a separate package within `synaphe-ai` when a client adds optional dependencies. Likewise, separate SQLite and PostgreSQL packages can share `synaphe-persistence`. The engine must build without either sibling, and the siblings must build without each other.
 
 ## 7. Modelling recovery with Quint or TLA+
 
@@ -316,8 +325,8 @@ For LangGraph, trace interrupts, strict resume, SQLite checkpointing, concurrent
 For each behaviour, decide whether to adopt it, change it deliberately, or leave it outside scope. Capture the reason alongside a language-independent fixture. Run the same scenario through TypeScript, a prospective Java reference and Haskell. The initial end-to-end criterion is a filing analysis that survives restart while waiting for approval and applies a documented policy if publication succeeds just before a crash.
 
 
-### Architectural recommendation
+### Architecture decision
 
-Develop two independently usable capabilities in one Synaphe repository. The first is a durable, general-purpose functional workflow engine with pure transitions, configurable persistence, effect interpreters and specified recovery semantics. Demonstrate it with the FX lifecycle. The second is an agent framework expressed using that engine, with provider-specific integrations, structured output, tools, human intervention and composable agents. Demonstrate it with local Ollama and EDGAR.
+[Synaphe #6](https://github.com/black-belt-badger/synaphe/issues/6) separates the workflow engine, agent library, checkpoint implementations and example application. Keep the recovery model with the engine so that every adapter can be tested against the same contract.
 
-A later repository split would be justified if the workflow engine becomes useful and releasable on its own. Until then, evolve the module boundaries together. The architectural test is whether the same execution and recovery rules serve both demonstrations while each application retains control of its business decisions.
+Use three examples in `synaphe-demo` to test the boundaries. The FX lifecycle exercises the engine without AI or a database. A local Ollama tool loop exercises agents without durable storage. The EDGAR workflow combines the libraries and checks that a pending approval survives a restart. These are acceptance scenarios for future implementation.
