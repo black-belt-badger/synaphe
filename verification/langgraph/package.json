@@ -1,0 +1,9 @@
+{
+  "name": "synaphe-langgraph-probes",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@langchain/langgraph": "1.8.2",
+    "@langchain/langgraph-checkpoint-sqlite": "1.1.1"
+  }
+}

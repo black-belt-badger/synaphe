@@ -93,6 +93,6 @@ The [v0.8.18 reference experiment](../../../research/synaphe-v0.8.18/HANDOFF.md)
 
 ## Evidence and governance
 
-Study [LangChain provider and agent boundaries](https://github.com/black-belt-badger/synaphe/issues/1) and [LangGraph execution](https://github.com/black-belt-badger/synaphe/issues/2). Translate observed traces into proposed EARS requirements. The [#3 checks](../../../verification/quint/README.md) exercise crash schedules and export regression cases. A portable scenario can be run against TypeScript, a Java reference and Haskell.
+The [LangGraph traces](../../../verification/langgraph/README.md) show that two processes can pass the same pending-ID check before either commits. The [proposed requirements](../requirements/future.md#approval-and-recovery) address that race at the decision boundary and the lost-reply window at the receiver. [LangChain provider research](https://github.com/black-belt-badger/synaphe/issues/1) remains open. The [#3 checks](../../../verification/quint/README.md) exercise crash schedules and export regression cases. A portable scenario can be run against TypeScript, a Java reference and Haskell.
 
 Record accepted decisions and reversals in [project history](../../../.agents/past.md), effective requirements in [current state](../../../.agents/present.md), and proposals in [future requirements](../requirements/future.md). Review diagrams alongside changes to these boundaries.
