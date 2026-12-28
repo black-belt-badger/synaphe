@@ -96,3 +96,5 @@ The [v0.8.18 reference experiment](../../../research/synaphe-v0.8.18/HANDOFF.md)
 The [Quint checks](../../../verification/quint/README.md) exercise crash schedules and export regression cases. Engine changes are also checked through the [independent review application](../../../examples/review/Main.hs).
 
 Record accepted decisions and reversals in [project history](../../../.agents/past.md), effective requirements in [current state](../../../.agents/present.md), and proposals in [future requirements](../requirements/future.md). Review diagrams alongside changes to these boundaries.
+
+The [R3 recovery contract review](../../../research/contract-review/README.md) tests request binding, receiver authority, provider finality and the limits of restoring coordinated copies.
