@@ -2,6 +2,6 @@
 
 Synaphe owns the workflow engine, checkpoint interface and recovery model. The [four-repository architecture](../docs/developer/architecture/README.md) assigns agents to synaphe-ai, concrete checkpoint stores to synaphe-persistence and application assembly to synaphe-demo. Keep the engine independent of all three.
 
-The Stack and Hpack scaffold builds an empty library and a discovered QuickCheck replay fixture. Research issues #1 and #2 and the Quint work in #3 inform the future API. No durable runtime or recovery guarantee is available yet.
+The Stack and Hpack scaffold exposes an empty library. Its tests exercise ledger replay and [approval and recovery traces](../verification/quint/README.md) from six finite Quint models for [#3](https://github.com/black-belt-badger/synaphe/issues/3). The keyed delivery result assumes an atomic receiver that retains the business key across retries. The public workflow API remains under design. Research issues #1 and #2 track upstream evidence.
 
-[Issue #8](https://github.com/black-belt-badger/synaphe/issues/8) has a [local v0.8.18 research candidate](../research/README.md) pending delivery. Its enrolled receiver, concrete stores and deterministic FX and AI fixtures are isolated experiments. The scaffold's public API and repository ownership remain unchanged.
+[PR #9](https://github.com/black-belt-badger/synaphe/pull/9) integrated the [v0.8.18 research candidate](../research/README.md) for #8. Its enrolled receiver, concrete stores and deterministic FX and AI fixtures are isolated experiments outside the Stack library.

@@ -1,0 +1,11 @@
+{
+  "name": "synaphe-quint-lab",
+  "private": true,
+  "scripts": {
+    "test": "bash check.sh",
+    "verify": "bash verify.sh"
+  },
+  "devDependencies": {
+    "@informalsystems/quint": "0.35.1"
+  }
+}

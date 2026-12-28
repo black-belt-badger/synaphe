@@ -87,12 +87,12 @@ stateDiagram-v2
 
 In the research example EDGAR provides the filing, Ollama analyses it and the application controls publication. Execution checkpoints track the current position, pending work and recorded results. Agent memory retains conversation context. The business repository owns approved research. These contracts can use one physical database.
 
-A crash after publication and before recording its outcome makes a retry ambiguous. The model will compare plain retry with an external service that deduplicates a stable action ID. Approval, concurrent resumes, failure and cancellation require explicit semantics before they become runtime guarantees.
+A crash after publication and before recording its outcome makes a retry ambiguous. The [Quint models and Haskell replays](../../../verification/quint/README.md) compare plain retry with an external service that atomically records a stable action ID alongside the write. A crash can cause a second send under either policy. The keyed receiver in the model commits one business write across both deliveries.
 
 The [v0.8.18 reference experiment](../../../research/synaphe-v0.8.18/HANDOFF.md) explores the ambiguous publication step with a single fenced provider. An independent SQLite ledger stages proposed row edits before PostgreSQL commits a receipt with the simulated effect. Recovery verifies the complete inventory before using the original answer. This experiment supplies evidence for the proposed recovery model without changing the engine or adapter boundaries.
 
 ## Evidence and governance
 
-Study [LangChain provider and agent boundaries](https://github.com/black-belt-badger/synaphe/issues/1) and [LangGraph execution](https://github.com/black-belt-badger/synaphe/issues/2). Translate observed traces into proposed EARS requirements. Use the [Quint model](https://github.com/black-belt-badger/synaphe/issues/3) to exercise crash schedules and export regression cases. A portable scenario can be run against TypeScript, a Java reference and Haskell.
+Study [LangChain provider and agent boundaries](https://github.com/black-belt-badger/synaphe/issues/1) and [LangGraph execution](https://github.com/black-belt-badger/synaphe/issues/2). Translate observed traces into proposed EARS requirements. The [#3 checks](../../../verification/quint/README.md) exercise crash schedules and export regression cases. A portable scenario can be run against TypeScript, a Java reference and Haskell.
 
 Record accepted decisions and reversals in [project history](../../../.agents/past.md), effective requirements in [current state](../../../.agents/present.md), and proposals in [future requirements](../requirements/future.md). Review diagrams alongside changes to these boundaries.

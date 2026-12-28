@@ -1,0 +1,12 @@
+decision	row	Alice	Bob	wire	sends	writes	receipt
+Open	Absent	Idle	Idle	-	0	0	-
+Approved	Absent	Idle	Idle	-	0	0	-
+Approved	Pending	Idle	Idle	-	0	0	-
+Approved	Pending	Held	Idle	-	0	0	-
+Approved	Pending	Waiting	Idle	Alice	1	0	-
+Approved	Pending	Down	Idle	Alice	1	0	-
+Approved	Pending	Down	Held	Alice	1	0	-
+Approved	Pending	Down	Waiting	Alice,Bob	2	0	-
+Approved	Pending	Down	Reply	Alice	2	1	run-7/publish/draft-7/rev-1
+Approved	Done	Down	Idle	Alice	2	1	run-7/publish/draft-7/rev-1
+Approved	Done	Down	Idle	-	2	1	run-7/publish/draft-7/rev-1
