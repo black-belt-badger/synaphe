@@ -6,6 +6,15 @@ on:
 permissions:
   contents: read
 jobs:
+  quint:
+    runs-on: ubuntu-24.04
+    defaults:
+      run:
+        working-directory: verification/quint
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+      - run: npm ci --ignore-scripts
+      - run: npm test
   test:
     runs-on: ubuntu-24.04
     steps:

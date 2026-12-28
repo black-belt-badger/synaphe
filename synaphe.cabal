@@ -12,6 +12,14 @@ bug-reports:    https://github.com/black-belt-badger/synaphe/issues
 license:        MIT
 license-file:   LICENSE
 build-type:     Simple
+extra-source-files:
+    verification/quint/fixtures/BeforeSend.tsv
+    verification/quint/fixtures/Denied.tsv
+    verification/quint/fixtures/Keyed.tsv
+    verification/quint/fixtures/LateKeyed.tsv
+    verification/quint/fixtures/LatePlain.tsv
+    verification/quint/fixtures/Plain.tsv
+    verification/quint/fixtures/Retry.tsv
 
 source-repository head
   type: git
@@ -33,6 +41,7 @@ test-suite synaphe-spec
   type: exitcode-stdio-1.0
   main-is: Spec.hs
   other-modules:
+      RecoverySpec
       ReplaySpec
       Paths_synaphe
   hs-source-dirs:
