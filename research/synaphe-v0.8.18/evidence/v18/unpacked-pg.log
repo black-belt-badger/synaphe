@@ -1,0 +1,71 @@
+PostgreSQL 17.12 (Debian 17.12-0+deb13u1) on x86_64-pc-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit
+fsync on synchronous_commit on
+Build profile: -w ghc-9.10.3 -O1
+In order, the following will be built (use -v for more details):
+ - synaphe-postgresql-0.8.18.0 (test:postgresql-conformance) (ephemeral targets)
+Preprocessing test suite 'postgresql-conformance' for synaphe-postgresql-0.8.18.0...
+Building test suite 'postgresql-conformance' for synaphe-postgresql-0.8.18.0...
+Running 1 test suites...
+Test suite postgresql-conformance: RUNNING...
+PostgreSQL journals = 2
+Storage: all nine commands passed lost responses before and after commit, including data-only reopens.
+Storage: competing starts, ordered work, scoped admission, bounded discovery and 32 Begin copies with one callback.
+Storage: expired position restored cancellation priority, due timer won the tie, and malformed plans left mail intact.
+Storage: pinned lookup, atomic overlapping ownership, negative replay and epoch fencing.
+Storage: bounded work, authority-qualified dispatch, takeover, stable retry key and evidence pages.
+Storage: uncertain NoRepeat Begin suppressed both callbacks and led to reconciliation.
+Storage: intervening tail survived, changed head rejected stale plan, live grant survived restart.
+Receiver holds before acquisition and after Begin preserved exposure without a callback.
+Worker passed busy inbox, cut, capacity, grant continuation, deferred admission, cursor wrap and lost Begin/Finish.
+Recovery passed abandoned replacement vs first grant, deadline, restart, backoff and late proof.
+Test suite postgresql-conformance: PASS
+Test suite logged to:
+$RELEASE/.build/packages.RuNZymhb/dist-newstyle/build/x86_64-linux/ghc-9.10.3/synaphe-postgresql-0.8.18.0/t/postgresql-conformance/test/synaphe-postgresql-0.8.18.0-postgresql-conformance.log
+1 of 1 test suites (1 of 1 test cases) passed.
+PASS unpacked PostgreSQL 2 lanes
+Build profile: -w ghc-9.10.3 -O1
+In order, the following will be built (use -v for more details):
+ - synaphe-postgresql-0.8.18.0 (test:postgresql-conformance) (ephemeral targets)
+Preprocessing test suite 'postgresql-conformance' for synaphe-postgresql-0.8.18.0...
+Building test suite 'postgresql-conformance' for synaphe-postgresql-0.8.18.0...
+Running 1 test suites...
+Test suite postgresql-conformance: RUNNING...
+PostgreSQL journals = 4
+Storage: all nine commands passed lost responses before and after commit, including data-only reopens.
+Storage: competing starts, ordered work, scoped admission, bounded discovery and 32 Begin copies with one callback.
+Storage: expired position restored cancellation priority, due timer won the tie, and malformed plans left mail intact.
+Storage: pinned lookup, atomic overlapping ownership, negative replay and epoch fencing.
+Storage: bounded work, authority-qualified dispatch, takeover, stable retry key and evidence pages.
+Storage: uncertain NoRepeat Begin suppressed both callbacks and led to reconciliation.
+Storage: intervening tail survived, changed head rejected stale plan, live grant survived restart.
+Receiver holds before acquisition and after Begin preserved exposure without a callback.
+Worker passed busy inbox, cut, capacity, grant continuation, deferred admission, cursor wrap and lost Begin/Finish.
+Recovery passed abandoned replacement vs first grant, deadline, restart, backoff and late proof.
+Test suite postgresql-conformance: PASS
+Test suite logged to:
+$RELEASE/.build/packages.RuNZymhb/dist-newstyle/build/x86_64-linux/ghc-9.10.3/synaphe-postgresql-0.8.18.0/t/postgresql-conformance/test/synaphe-postgresql-0.8.18.0-postgresql-conformance.log
+1 of 1 test suites (1 of 1 test cases) passed.
+PASS unpacked PostgreSQL 4 lanes
+Build profile: -w ghc-9.10.3 -O1
+In order, the following will be built (use -v for more details):
+ - synaphe-postgresql-0.8.18.0 (test:postgresql-conformance) (ephemeral targets)
+Preprocessing test suite 'postgresql-conformance' for synaphe-postgresql-0.8.18.0...
+Building test suite 'postgresql-conformance' for synaphe-postgresql-0.8.18.0...
+Running 1 test suites...
+Test suite postgresql-conformance: RUNNING...
+PostgreSQL journals = 8
+Storage: all nine commands passed lost responses before and after commit, including data-only reopens.
+Storage: competing starts, ordered work, scoped admission, bounded discovery and 32 Begin copies with one callback.
+Storage: expired position restored cancellation priority, due timer won the tie, and malformed plans left mail intact.
+Storage: pinned lookup, atomic overlapping ownership, negative replay and epoch fencing.
+Storage: bounded work, authority-qualified dispatch, takeover, stable retry key and evidence pages.
+Storage: uncertain NoRepeat Begin suppressed both callbacks and led to reconciliation.
+Storage: intervening tail survived, changed head rejected stale plan, live grant survived restart.
+Receiver holds before acquisition and after Begin preserved exposure without a callback.
+Worker passed busy inbox, cut, capacity, grant continuation, deferred admission, cursor wrap and lost Begin/Finish.
+Recovery passed abandoned replacement vs first grant, deadline, restart, backoff and late proof.
+Test suite postgresql-conformance: PASS
+Test suite logged to:
+$RELEASE/.build/packages.RuNZymhb/dist-newstyle/build/x86_64-linux/ghc-9.10.3/synaphe-postgresql-0.8.18.0/t/postgresql-conformance/test/synaphe-postgresql-0.8.18.0-postgresql-conformance.log
+1 of 1 test suites (1 of 1 test cases) passed.
+PASS unpacked PostgreSQL 8 lanes

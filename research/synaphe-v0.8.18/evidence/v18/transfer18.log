@@ -1,0 +1,8 @@
+PostgreSQL 17.12 (Debian 17.12-0+deb13u1) on x86_64-pc-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit
+fsync on synchronous_commit on
+waiting for server to promote.... done
+server promoted
+PASS interrupted checkpoint, conflicting batch, lost retirement and seal, stale promotion, assignment drift, restarted assignment
+PostgreSQL 17.12 (Debian 17.12-0+deb13u1) on x86_64-pc-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit
+fsync on synchronous_commit on
+PASS net deletion and insertion, repeat registration leaves tip unchanged

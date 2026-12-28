@@ -1,0 +1,49 @@
+PostgreSQL 17.12 (Debian 17.12-0+deb13u1) on x86_64-pc-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit
+SETTINGS on|on|128MB|1GB
+SEED 1 128
+SEED 2 128
+STAGED 1.43
+SHAPE mixed 128,128 514|235408|245238|9402035
+CASE control full 2034856 counters 257 257
+INITIAL [(1,257,941632),(2,257,941632),(3,15,59968),(4,17,66712)]
+RESIDENT first-owner 2009944 [[(RunHead (Run 1) 257,941632),(RunHead (Run 2) 257,941632),(RunHead (Run 3) 15,59968),(RunHead (Run 4) 17,66712)]]
+RESIDENT live-at-inspection 2009944 [[(RunHead (Run 1) 257,941632),(RunHead (Run 2) 257,941632),(RunHead (Run 3) 15,59968),(RunHead (Run 4) 17,66712)]]
+CacheMatched 0 0 0
+RESIDENT Ready 2009944 [[(RunHead (Run 1) 257,941632),(RunHead (Run 2) 257,941632),(RunHead (Run 3) 15,59968),(RunHead (Run 4) 17,66712)]]
+WORK Ready copied 0
+RESIDENT FirstSlice 1077264 [[(RunHead (Run 2) 257,941632),(RunHead (Run 3) 15,59968),(RunHead (Run 4) 21,75664)]]
+WORK FirstSlice copied 0
+RESIDENT AcceptedTurns 1093224 [[(RunHead (Run 2) 257,941632),(RunHead (Run 3) 17,69560),(RunHead (Run 4) 22,82032)]]
+WORK AcceptedTurns copied 0
+RESIDENT ConfirmedFXAI 1093224 [[(RunHead (Run 2) 257,941632),(RunHead (Run 3) 17,69560),(RunHead (Run 4) 22,82032)]]
+WORK ConfirmedFXAI copied 0
+Worker FX Purchased, one order, two booking calls, one charge of 110300 cents. AI Done, one publication, no resend. Recovered 41 intents.
+RESIDENT IntentsResolved 1093224 [[(RunHead (Run 2) 257,941632),(RunHead (Run 3) 17,69560),(RunHead (Run 4) 22,82032)]]
+WORK IntentsResolved copied 0
+FINAL [(1,257,941632),(2,257,941632),(3,17,69560),(4,22,82032)]
+PASS confirmed workflow receipt histories agree after immediate restart
+PostgreSQL 17.12 (Debian 17.12-0+deb13u1) on x86_64-pc-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit
+SETTINGS on|on|128MB|1GB
+SEED 1 128
+SEED 2 128
+STAGED 0.767
+SHAPE mixed 128,128 514|235408|245238|9402035
+CASE pressure full 2034856 counters 257 257
+INITIAL [(1,257,941632),(2,257,941632),(3,15,59968),(4,17,66712)]
+RESIDENT first-owner 2009944 [[(RunHead (Run 1) 257,941632),(RunHead (Run 2) 257,941632),(RunHead (Run 3) 15,59968),(RunHead (Run 4) 17,66712)]]
+RESIDENT target-open 2009944 [[(RunHead (Run 1) 257,941632),(RunHead (Run 2) 257,941632),(RunHead (Run 3) 15,59968),(RunHead (Run 4) 17,66712)],[]]
+RESIDENT live-at-inspection 0 [[]]
+CacheMatched 4 251243 2009944
+RESIDENT Ready 0 [[]]
+WORK Ready copied 0
+RESIDENT FirstSlice 135632 [[(RunHead (Run 3) 15,59968),(RunHead (Run 4) 21,75664)]]
+WORK FirstSlice copied 32
+RESIDENT AcceptedTurns 151592 [[(RunHead (Run 3) 17,69560),(RunHead (Run 4) 22,82032)]]
+WORK AcceptedTurns copied 32
+RESIDENT ConfirmedFXAI 151592 [[(RunHead (Run 3) 17,69560),(RunHead (Run 4) 22,82032)]]
+WORK ConfirmedFXAI copied 32
+Worker FX Purchased, one order, two booking calls, one charge of 110300 cents. AI Done, one publication, no resend. Recovered 41 intents.
+RESIDENT IntentsResolved 151592 [[(RunHead (Run 3) 17,69560),(RunHead (Run 4) 22,82032)]]
+WORK IntentsResolved copied 32
+FINAL [(1,257,941632),(2,257,941632),(3,17,69560),(4,22,82032)]
+PASS confirmed workflow receipt histories agree after immediate restart

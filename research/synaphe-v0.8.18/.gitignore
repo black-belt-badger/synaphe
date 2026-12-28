@@ -1,0 +1,11 @@
+.build/
+dist-newstyle/
+*.sqlite
+*.sqlite-journal
+*.sqlite-wal
+*.sqlite-shm
+*.continuity
+*.continuity-journal
+*.sqlite-mj*
+
+__pycache__/

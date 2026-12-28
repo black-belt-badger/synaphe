@@ -1,0 +1,35 @@
+PASS three distinct approved deployments
+PostgreSQL 17.12 (Debian 17.12-0+deb13u1) on x86_64-pc-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit
+SETTINGS on|on|128MB|1GB
+CROSS normal
+PASS FX second finish LostAuthority
+PASS worker normal FX Purchased one order, two same-key finish calls, budget v2 spend 110300 AI Done one tool dispatch, publications 1 42 resolved intents
+PASS deployment mismatches held at cut 34, cap 4096, worker copied 328
+PASS alternate pin rejected by checkActivation B business/1
+PASS alternate pin rejected by checkActivation A business/2
+PASS original pin after restart CacheNeedsReplay 1 rows copied 39
+PASS 42 unchanged receipt rows after restart and all three reopens
+CROSS refuse
+PASS FX second finish LostAuthority
+PASS worker refuse FX Purchased one order, two same-key finish calls, budget v2 spend 110300 AI ExecutionExcluded one tool dispatch, publications 0 42 resolved intents
+PASS deployment mismatches held at cut 34, cap 4096, worker copied 328
+PASS alternate pin rejected by checkActivation B business/1
+PASS alternate pin rejected by checkActivation A business/2
+PASS original pin after restart CacheNeedsReplay 1 rows copied 39
+PASS 42 unchanged receipt rows after restart and all three reopens
+CROSS release
+PASS FX second finish LostAuthority
+PASS worker release FX Returned one order, two same-key finish calls, budget v2 spend 0 AI Done one tool dispatch, publications 1 42 resolved intents
+PASS deployment mismatches held at cut 34, cap 4096, worker copied 328
+PASS alternate pin rejected by checkActivation B business/1
+PASS alternate pin rejected by checkActivation A business/2
+PASS original pin after restart CacheNeedsReplay 1 rows copied 39
+PASS 42 unchanged receipt rows after restart and all three reopens
+CROSS both
+PASS FX second finish LostAuthority
+PASS worker both FX Returned one order, two same-key finish calls, budget v2 spend 0 AI ExecutionExcluded one tool dispatch, publications 0 42 resolved intents
+PASS deployment mismatches held at cut 34, cap 4096, worker copied 328
+PASS alternate pin rejected by checkActivation B business/1
+PASS alternate pin rejected by checkActivation A business/2
+PASS original pin after restart CacheNeedsReplay 1 rows copied 39
+PASS 42 unchanged receipt rows after restart and all three reopens

@@ -1,0 +1,707 @@
+PostgreSQL 17.12 (Debian 17.12-0+deb13u1) on x86_64-pc-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit
+SETTINGS on|on|128MB|1GB
+SEED 1 128
+SEED 2 128
+STAGED 0.166
+SHAPE handle0 128,128 514|235408|245238|9402035
+SECONDS_MAX_LIVE_BYTES handle 1883264 1.979 2923408
+CASE active handle 1883264 background
+HELD AT-CUT [(1,257),(2,257)] 0
+WORK FirstSlice 32
+WORK AcceptedTurns 32
+WORK ConfirmedFXAI 32
+Worker FX Purchased, one order, two booking calls, one charge of 110300 cents. AI Done, one publication, no resend. Recovered 41 intents.
+WORK IntentsResolved 32
+HELD OPEN [(1,257),(3,17),(4,22)] 790040
+PHASE 1 business 0 0 0 [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0]
+HELD business [(1,257),(3,17),(4,22)] 790040
+PHASE 1 counters 298 246 544 [0,257,0,41,0,41,0,41,0,41,0,41,0,41,0,41]
+HELD counters [(1,257),(2,216),(3,17),(4,22)] 2000
+PHASE 1 mixed 41 123 164 [0,0,41,0,0,0,41,0,0,0,41,0,0,0,41,0]
+HELD mixed [(1,257),(2,216),(3,17),(4,22)] 2000
+PHASE 2 business 0 0 0 [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0]
+HELD business [(1,257),(2,216),(3,17),(4,22)] 2000
+PHASE 2 counters 82 246 328 [0,41,0,41,0,41,0,41,0,41,0,41,0,41,0,41]
+HELD counters [(1,257),(2,216),(3,17),(4,22)] 2000
+PHASE 2 mixed 41 123 164 [0,0,41,0,0,0,41,0,0,0,41,0,0,0,41,0]
+HELD mixed [(1,257),(2,216),(3,17),(4,22)] 2000
+PHASE 3 business 0 0 0 [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0]
+HELD business [(1,257),(2,216),(3,17),(4,22)] 2000
+PHASE 3 counters 82 246 328 [0,41,0,41,0,41,0,41,0,41,0,41,0,41,0,41]
+HELD counters [(1,257),(2,216),(3,17),(4,22)] 2000
+PHASE 3 mixed 41 123 164 [0,0,41,0,0,0,41,0,0,0,41,0,0,0,41,0]
+HELD mixed [(1,257),(2,216),(3,17),(4,22)] 2000
+CASE fresh handle 1883264 background
+PREVIEW CacheMatched 2 235408 1883264
+HELD OPEN [(1,257),(2,257)] 0
+PHASE 0 background 0 0 0 [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0]
+HELD background [(1,257),(2,257)] 0
+CASE fresh handle 1883264 business
+PREVIEW CacheNeedsReplay 1
+HELD OPEN [(1,257),(2,216),(3,17),(4,22)] 2000
+PHASE 0 business 0 0 0 [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0]
+HELD business [(1,257),(2,216),(3,17),(4,22)] 2000
+PASS 555 receipts and identical cold placement and reads across immediate restart
+SHAPE process0 128,128 514|235408|245238|9402035
+SECONDS_MAX_LIVE_BYTES process 1883264 1.322 2817816
+CASE active process 1883264 background
+HELD AT-CUT [(1,257),(2,257)] 0
+WORK FirstSlice 32
+WORK AcceptedTurns 32
+WORK ConfirmedFXAI 32
+Worker FX Purchased, one order, two booking calls, one charge of 110300 cents. AI Done, one publication, no resend. Recovered 41 intents.
+WORK IntentsResolved 32
+HELD OPEN [(1,257),(3,17),(4,22)] 790040
+PHASE 1 business 0 0 0 [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0]
+HELD business [(1,257),(3,17),(4,22)] 790040
+PHASE 1 counters 298 246 544 [0,257,0,41,0,41,0,41,0,41,0,41,0,41,0,41]
+HELD counters [(1,257),(2,216),(3,17),(4,22)] 2000
+PHASE 1 mixed 41 123 164 [0,0,41,0,0,0,41,0,0,0,41,0,0,0,41,0]
+HELD mixed [(1,257),(2,216),(3,17),(4,22)] 2000
+PHASE 2 business 0 0 0 [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0]
+HELD business [(1,257),(2,216),(3,17),(4,22)] 2000
+PHASE 2 counters 82 246 328 [0,41,0,41,0,41,0,41,0,41,0,41,0,41,0,41]
+HELD counters [(1,257),(2,216),(3,17),(4,22)] 2000
+PHASE 2 mixed 41 123 164 [0,0,41,0,0,0,41,0,0,0,41,0,0,0,41,0]
+HELD mixed [(1,257),(2,216),(3,17),(4,22)] 2000
+PHASE 3 business 0 0 0 [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0]
+HELD business [(1,257),(2,216),(3,17),(4,22)] 2000
+PHASE 3 counters 82 246 328 [0,41,0,41,0,41,0,41,0,41,0,41,0,41,0,41]
+HELD counters [(1,257),(2,216),(3,17),(4,22)] 2000
+PHASE 3 mixed 41 123 164 [0,0,41,0,0,0,41,0,0,0,41,0,0,0,41,0]
+HELD mixed [(1,257),(2,216),(3,17),(4,22)] 2000
+CASE fresh process 1883264 background
+PREVIEW CacheMatched 2 235408 1883264
+HELD OPEN [(1,257),(2,257)] 0
+PHASE 0 background 0 0 0 [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0]
+HELD background [(1,257),(2,257)] 0
+CASE fresh process 1883264 business
+PREVIEW CacheNeedsReplay 1
+HELD OPEN [(1,257),(2,216),(3,17),(4,22)] 2000
+PHASE 0 business 0 0 0 [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0]
+HELD business [(1,257),(2,216),(3,17),(4,22)] 2000
+PASS 555 receipts and identical cold placement and reads across immediate restart
+SHAPE handle1 128,128 514|235408|245238|9402035
+SECONDS_MAX_LIVE_BYTES handle 1883272 1.468 3125488
+CASE active handle 1883272 background
+HELD AT-CUT [(1,257),(2,257)] 8
+WORK FirstSlice 32
+WORK AcceptedTurns 32
+WORK ConfirmedFXAI 32
+Worker FX Purchased, one order, two booking calls, one charge of 110300 cents. AI Done, one publication, no resend. Recovered 41 intents.
+WORK IntentsResolved 32
+HELD OPEN [(1,257),(3,17),(4,22)] 790048
+PHASE 1 business 0 0 0 [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0]
+HELD business [(1,257),(3,17),(4,22)] 790048
+PHASE 1 counters 298 246 544 [0,257,0,41,0,41,0,41,0,41,0,41,0,41,0,41]
+HELD counters [(1,257),(2,216),(3,17),(4,22)] 2008
+PHASE 1 mixed 41 123 164 [0,0,41,0,0,0,41,0,0,0,41,0,0,0,41,0]
+HELD mixed [(1,257),(2,216),(3,17),(4,22)] 2008
+PHASE 2 business 0 0 0 [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0]
+HELD business [(1,257),(2,216),(3,17),(4,22)] 2008
+PHASE 2 counters 82 246 328 [0,41,0,41,0,41,0,41,0,41,0,41,0,41,0,41]
+HELD counters [(1,257),(2,216),(3,17),(4,22)] 2008
+PHASE 2 mixed 41 123 164 [0,0,41,0,0,0,41,0,0,0,41,0,0,0,41,0]
+HELD mixed [(1,257),(2,216),(3,17),(4,22)] 2008
+PHASE 3 business 0 0 0 [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0]
+HELD business [(1,257),(2,216),(3,17),(4,22)] 2008
+PHASE 3 counters 82 246 328 [0,41,0,41,0,41,0,41,0,41,0,41,0,41,0,41]
+HELD counters [(1,257),(2,216),(3,17),(4,22)] 2008
+PHASE 3 mixed 41 123 164 [0,0,41,0,0,0,41,0,0,0,41,0,0,0,41,0]
+HELD mixed [(1,257),(2,216),(3,17),(4,22)] 2008
+CASE fresh handle 1883272 background
+PREVIEW CacheMatched 2 235408 1883264
+HELD OPEN [(1,257),(2,257)] 8
+PHASE 0 background 0 0 0 [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0]
+HELD background [(1,257),(2,257)] 8
+CASE fresh handle 1883272 business
+PREVIEW CacheNeedsReplay 1
+HELD OPEN [(1,257),(2,216),(3,17),(4,22)] 2008
+PHASE 0 business 0 0 0 [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0]
+HELD business [(1,257),(2,216),(3,17),(4,22)] 2008
+PASS 555 receipts and identical cold placement and reads across immediate restart
+SHAPE process1 128,128 514|235408|245238|9402035
+SECONDS_MAX_LIVE_BYTES process 1883272 1.457 4292392
+CASE active process 1883272 background
+HELD AT-CUT [(1,257),(2,257)] 8
+WORK FirstSlice 32
+WORK AcceptedTurns 32
+WORK ConfirmedFXAI 32
+Worker FX Purchased, one order, two booking calls, one charge of 110300 cents. AI Done, one publication, no resend. Recovered 41 intents.
+WORK IntentsResolved 32
+HELD OPEN [(1,257),(3,17),(4,22)] 790048
+PHASE 1 business 0 0 0 [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0]
+HELD business [(1,257),(3,17),(4,22)] 790048
+PHASE 1 counters 298 246 544 [0,257,0,41,0,41,0,41,0,41,0,41,0,41,0,41]
+HELD counters [(1,257),(2,216),(3,17),(4,22)] 2008
+PHASE 1 mixed 41 123 164 [0,0,41,0,0,0,41,0,0,0,41,0,0,0,41,0]
+HELD mixed [(1,257),(2,216),(3,17),(4,22)] 2008
+PHASE 2 business 0 0 0 [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0]
+HELD business [(1,257),(2,216),(3,17),(4,22)] 2008
+PHASE 2 counters 82 246 328 [0,41,0,41,0,41,0,41,0,41,0,41,0,41,0,41]
+HELD counters [(1,257),(2,216),(3,17),(4,22)] 2008
+PHASE 2 mixed 41 123 164 [0,0,41,0,0,0,41,0,0,0,41,0,0,0,41,0]
+HELD mixed [(1,257),(2,216),(3,17),(4,22)] 2008
+PHASE 3 business 0 0 0 [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0]
+HELD business [(1,257),(2,216),(3,17),(4,22)] 2008
+PHASE 3 counters 82 246 328 [0,41,0,41,0,41,0,41,0,41,0,41,0,41,0,41]
+HELD counters [(1,257),(2,216),(3,17),(4,22)] 2008
+PHASE 3 mixed 41 123 164 [0,0,41,0,0,0,41,0,0,0,41,0,0,0,41,0]
+HELD mixed [(1,257),(2,216),(3,17),(4,22)] 2008
+CASE fresh process 1883272 background
+PREVIEW CacheMatched 2 235408 1883264
+HELD OPEN [(1,257),(2,257)] 8
+PHASE 0 background 0 0 0 [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0]
+HELD background [(1,257),(2,257)] 8
+CASE fresh process 1883272 business
+PREVIEW CacheNeedsReplay 1
+HELD OPEN [(1,257),(2,216),(3,17),(4,22)] 2008
+PHASE 0 business 0 0 0 [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0]
+HELD business [(1,257),(2,216),(3,17),(4,22)] 2008
+PASS 555 receipts and identical cold placement and reads across immediate restart
+SHAPE handle2 128,128 514|235408|245238|9402035
+SECONDS_MAX_LIVE_BYTES handle 1883271 1.384 2928656
+CASE active handle 1883271 background
+HELD AT-CUT [(1,257),(2,257)] 0
+WORK FirstSlice 32
+WORK AcceptedTurns 32
+WORK ConfirmedFXAI 32
+Worker FX Purchased, one order, two booking calls, one charge of 110300 cents. AI Done, one publication, no resend. Recovered 41 intents.
+WORK IntentsResolved 32
+HELD OPEN [(1,257),(3,17),(4,22)] 790040
+PHASE 1 business 0 0 0 [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0]
+HELD business [(1,257),(3,17),(4,22)] 790040
+PHASE 1 counters 298 246 544 [0,257,0,41,0,41,0,41,0,41,0,41,0,41,0,41]
+HELD counters [(1,257),(2,216),(3,17),(4,22)] 2000
+PHASE 1 mixed 41 123 164 [0,0,41,0,0,0,41,0,0,0,41,0,0,0,41,0]
+HELD mixed [(1,257),(2,216),(3,17),(4,22)] 2000
+PHASE 2 business 0 0 0 [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0]
+HELD business [(1,257),(2,216),(3,17),(4,22)] 2000
+PHASE 2 counters 82 246 328 [0,41,0,41,0,41,0,41,0,41,0,41,0,41,0,41]
+HELD counters [(1,257),(2,216),(3,17),(4,22)] 2000
+PHASE 2 mixed 41 123 164 [0,0,41,0,0,0,41,0,0,0,41,0,0,0,41,0]
+HELD mixed [(1,257),(2,216),(3,17),(4,22)] 2000
+PHASE 3 business 0 0 0 [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0]
+HELD business [(1,257),(2,216),(3,17),(4,22)] 2000
+PHASE 3 counters 82 246 328 [0,41,0,41,0,41,0,41,0,41,0,41,0,41,0,41]
+HELD counters [(1,257),(2,216),(3,17),(4,22)] 2000
+PHASE 3 mixed 41 123 164 [0,0,41,0,0,0,41,0,0,0,41,0,0,0,41,0]
+HELD mixed [(1,257),(2,216),(3,17),(4,22)] 2000
+CASE fresh handle 1883271 background
+PREVIEW CacheMatched 2 235408 1883264
+HELD OPEN [(1,257),(2,257)] 0
+PHASE 0 background 0 0 0 [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0]
+HELD background [(1,257),(2,257)] 0
+CASE fresh handle 1883271 business
+PREVIEW CacheNeedsReplay 1
+HELD OPEN [(1,257),(2,216),(3,17),(4,22)] 2000
+PHASE 0 business 0 0 0 [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0]
+HELD business [(1,257),(2,216),(3,17),(4,22)] 2000
+PASS 555 receipts and identical cold placement and reads across immediate restart
+SHAPE process2 128,128 514|235408|245238|9402035
+SECONDS_MAX_LIVE_BYTES process 1883271 1.175 2589712
+CASE active process 1883271 background
+HELD AT-CUT [(1,257),(2,257)] 7
+WORK FirstSlice 32
+WORK AcceptedTurns 32
+WORK ConfirmedFXAI 32
+Worker FX Purchased, one order, two booking calls, one charge of 110300 cents. AI Done, one publication, no resend. Recovered 41 intents.
+WORK IntentsResolved 32
+HELD OPEN [(1,257),(3,17),(4,22)] 790047
+PHASE 1 business 0 0 0 [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0]
+HELD business [(1,257),(3,17),(4,22)] 790047
+PHASE 1 counters 298 246 544 [0,257,0,41,0,41,0,41,0,41,0,41,0,41,0,41]
+HELD counters [(1,257),(2,216),(3,17),(4,22)] 2007
+PHASE 1 mixed 41 123 164 [0,0,41,0,0,0,41,0,0,0,41,0,0,0,41,0]
+HELD mixed [(1,257),(2,216),(3,17),(4,22)] 2007
+PHASE 2 business 0 0 0 [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0]
+HELD business [(1,257),(2,216),(3,17),(4,22)] 2007
+PHASE 2 counters 82 246 328 [0,41,0,41,0,41,0,41,0,41,0,41,0,41,0,41]
+HELD counters [(1,257),(2,216),(3,17),(4,22)] 2007
+PHASE 2 mixed 41 123 164 [0,0,41,0,0,0,41,0,0,0,41,0,0,0,41,0]
+HELD mixed [(1,257),(2,216),(3,17),(4,22)] 2007
+PHASE 3 business 0 0 0 [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0]
+HELD business [(1,257),(2,216),(3,17),(4,22)] 2007
+PHASE 3 counters 82 246 328 [0,41,0,41,0,41,0,41,0,41,0,41,0,41,0,41]
+HELD counters [(1,257),(2,216),(3,17),(4,22)] 2007
+PHASE 3 mixed 41 123 164 [0,0,41,0,0,0,41,0,0,0,41,0,0,0,41,0]
+HELD mixed [(1,257),(2,216),(3,17),(4,22)] 2007
+CASE fresh process 1883271 background
+PREVIEW CacheMatched 2 235408 1883264
+HELD OPEN [(1,257),(2,257)] 7
+PHASE 0 background 0 0 0 [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0]
+HELD background [(1,257),(2,257)] 7
+CASE fresh process 1883271 business
+PREVIEW CacheNeedsReplay 1
+HELD OPEN [(1,257),(2,216),(3,17),(4,22)] 2007
+PHASE 0 business 0 0 0 [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0]
+HELD business [(1,257),(2,216),(3,17),(4,22)] 2007
+PASS 555 receipts and identical cold placement and reads across immediate restart
+SHAPE handle3 128,128 514|235408|245238|9402035
+SECONDS_MAX_LIVE_BYTES handle 1885824 1.268 4177728
+CASE active handle 1885824 background
+HELD AT-CUT [(1,257),(2,257)] 2560
+WORK FirstSlice 121
+WORK AcceptedTurns 247
+WORK ConfirmedFXAI 286
+Worker FX Purchased, one order, two booking calls, one charge of 110300 cents. AI Done, one publication, no resend. Recovered 41 intents.
+WORK IntentsResolved 286
+HELD OPEN [(1,257),(2,257)] 2560
+PHASE 1 business 78 95 173 [17,22,17,22,17,22,17,22,17,0,0,0,0,0,0,0]
+HELD business [(1,257),(3,17),(4,22)] 792600
+PHASE 1 counters 298 246 544 [0,257,0,41,0,41,0,41,0,41,0,41,0,41,0,41]
+HELD counters [(1,257),(2,216),(3,17),(4,22)] 4560
+PHASE 1 mixed 41 123 164 [0,0,41,0,0,0,41,0,0,0,41,0,0,0,41,0]
+HELD mixed [(1,257),(2,216),(3,17),(4,22)] 4560
+PHASE 2 business 0 0 0 [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0]
+HELD business [(1,257),(2,216),(3,17),(4,22)] 4560
+PHASE 2 counters 82 246 328 [0,41,0,41,0,41,0,41,0,41,0,41,0,41,0,41]
+HELD counters [(1,257),(2,216),(3,17),(4,22)] 4560
+PHASE 2 mixed 41 123 164 [0,0,41,0,0,0,41,0,0,0,41,0,0,0,41,0]
+HELD mixed [(1,257),(2,216),(3,17),(4,22)] 4560
+PHASE 3 business 0 0 0 [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0]
+HELD business [(1,257),(2,216),(3,17),(4,22)] 4560
+PHASE 3 counters 82 246 328 [0,41,0,41,0,41,0,41,0,41,0,41,0,41,0,41]
+HELD counters [(1,257),(2,216),(3,17),(4,22)] 4560
+PHASE 3 mixed 41 123 164 [0,0,41,0,0,0,41,0,0,0,41,0,0,0,41,0]
+HELD mixed [(1,257),(2,216),(3,17),(4,22)] 4560
+CASE fresh handle 1885824 background
+PREVIEW CacheMatched 2 235408 1883264
+HELD OPEN [(1,257),(2,257)] 2560
+PHASE 0 background 0 0 0 [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0]
+HELD background [(1,257),(2,257)] 2560
+CASE fresh handle 1885824 business
+PREVIEW CacheNeedsReplay 1
+HELD OPEN [(1,257),(2,216),(3,17),(4,22)] 4560
+PHASE 0 business 0 0 0 [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0]
+HELD business [(1,257),(2,216),(3,17),(4,22)] 4560
+PASS 555 receipts and identical cold placement and reads across immediate restart
+SHAPE process3 128,128 514|235408|245238|9402035
+SECONDS_MAX_LIVE_BYTES process 1885824 1.146 3535912
+CASE active process 1885824 background
+HELD AT-CUT [(1,257),(2,257)] 2560
+WORK FirstSlice 121
+WORK AcceptedTurns 247
+WORK ConfirmedFXAI 286
+Worker FX Purchased, one order, two booking calls, one charge of 110300 cents. AI Done, one publication, no resend. Recovered 41 intents.
+WORK IntentsResolved 286
+HELD OPEN [(1,257),(2,257)] 2560
+PHASE 1 business 78 95 173 [17,22,17,22,17,22,17,22,17,0,0,0,0,0,0,0]
+HELD business [(1,257),(3,17),(4,22)] 792600
+PHASE 1 counters 298 246 544 [0,257,0,41,0,41,0,41,0,41,0,41,0,41,0,41]
+HELD counters [(1,257),(2,216),(3,17),(4,22)] 4560
+PHASE 1 mixed 41 123 164 [0,0,41,0,0,0,41,0,0,0,41,0,0,0,41,0]
+HELD mixed [(1,257),(2,216),(3,17),(4,22)] 4560
+PHASE 2 business 0 0 0 [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0]
+HELD business [(1,257),(2,216),(3,17),(4,22)] 4560
+PHASE 2 counters 82 246 328 [0,41,0,41,0,41,0,41,0,41,0,41,0,41,0,41]
+HELD counters [(1,257),(2,216),(3,17),(4,22)] 4560
+PHASE 2 mixed 41 123 164 [0,0,41,0,0,0,41,0,0,0,41,0,0,0,41,0]
+HELD mixed [(1,257),(2,216),(3,17),(4,22)] 4560
+PHASE 3 business 0 0 0 [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0]
+HELD business [(1,257),(2,216),(3,17),(4,22)] 4560
+PHASE 3 counters 82 246 328 [0,41,0,41,0,41,0,41,0,41,0,41,0,41,0,41]
+HELD counters [(1,257),(2,216),(3,17),(4,22)] 4560
+PHASE 3 mixed 41 123 164 [0,0,41,0,0,0,41,0,0,0,41,0,0,0,41,0]
+HELD mixed [(1,257),(2,216),(3,17),(4,22)] 4560
+CASE fresh process 1885824 background
+PREVIEW CacheMatched 2 235408 1883264
+HELD OPEN [(1,257),(2,257)] 2560
+PHASE 0 background 0 0 0 [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0]
+HELD background [(1,257),(2,257)] 2560
+CASE fresh process 1885824 business
+PREVIEW CacheNeedsReplay 1
+HELD OPEN [(1,257),(2,216),(3,17),(4,22)] 4560
+PHASE 0 business 0 0 0 [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0]
+HELD business [(1,257),(2,216),(3,17),(4,22)] 4560
+PASS 555 receipts and identical cold placement and reads across immediate restart
+SHAPE handle4 128,128 514|235408|245238|9402035
+SECONDS_MAX_LIVE_BYTES handle 1963264 1.185 4286352
+CASE active handle 1963264 background
+HELD AT-CUT [(1,257),(2,257),(3,4),(4,17)] 728
+WORK FirstSlice 22
+WORK AcceptedTurns 33
+WORK ConfirmedFXAI 33
+Worker FX Purchased, one order, two booking calls, one charge of 110300 cents. AI Done, one publication, no resend. Recovered 41 intents.
+WORK IntentsResolved 33
+HELD OPEN [(1,257),(3,17),(4,22)] 870040
+PHASE 1 business 0 0 0 [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0]
+HELD business [(1,257),(3,17),(4,22)] 870040
+PHASE 1 counters 276 114 390 [0,257,0,19,0,19,0,19,0,19,0,19,0,19,0,19]
+HELD counters [(1,257),(2,238),(3,17),(4,22)] 512
+PHASE 1 mixed 19 57 76 [0,0,19,0,0,0,19,0,0,0,19,0,0,0,19,0]
+HELD mixed [(1,257),(2,238),(3,17),(4,22)] 512
+PHASE 2 business 0 0 0 [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0]
+HELD business [(1,257),(2,238),(3,17),(4,22)] 512
+PHASE 2 counters 38 114 152 [0,19,0,19,0,19,0,19,0,19,0,19,0,19,0,19]
+HELD counters [(1,257),(2,238),(3,17),(4,22)] 512
+PHASE 2 mixed 19 57 76 [0,0,19,0,0,0,19,0,0,0,19,0,0,0,19,0]
+HELD mixed [(1,257),(2,238),(3,17),(4,22)] 512
+PHASE 3 business 0 0 0 [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0]
+HELD business [(1,257),(2,238),(3,17),(4,22)] 512
+PHASE 3 counters 38 114 152 [0,19,0,19,0,19,0,19,0,19,0,19,0,19,0,19]
+HELD counters [(1,257),(2,238),(3,17),(4,22)] 512
+PHASE 3 mixed 19 57 76 [0,0,19,0,0,0,19,0,0,0,19,0,0,0,19,0]
+HELD mixed [(1,257),(2,238),(3,17),(4,22)] 512
+CASE fresh handle 1963264 background
+PREVIEW CacheNeedsReplay 1
+HELD OPEN [(1,257),(2,257),(3,17),(4,2)] 1944
+PHASE 0 background 0 0 0 [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0]
+HELD background [(1,257),(2,257),(3,17),(4,2)] 1944
+CASE fresh handle 1963264 business
+PREVIEW CacheNeedsReplay 1
+HELD OPEN [(1,257),(2,238),(3,17),(4,22)] 512
+PHASE 0 business 0 0 0 [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0]
+HELD business [(1,257),(2,238),(3,17),(4,22)] 512
+PASS 555 receipts and identical cold placement and reads across immediate restart
+SHAPE process4 128,128 514|235408|245238|9402035
+SECONDS_MAX_LIVE_BYTES process 1963264 1.145 2744240
+CASE active process 1963264 background
+HELD AT-CUT [(1,257),(2,257),(3,4),(4,17)] 728
+WORK FirstSlice 22
+WORK AcceptedTurns 33
+WORK ConfirmedFXAI 33
+Worker FX Purchased, one order, two booking calls, one charge of 110300 cents. AI Done, one publication, no resend. Recovered 41 intents.
+WORK IntentsResolved 33
+HELD OPEN [(1,257),(3,17),(4,22)] 870040
+PHASE 1 business 0 0 0 [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0]
+HELD business [(1,257),(3,17),(4,22)] 870040
+PHASE 1 counters 276 114 390 [0,257,0,19,0,19,0,19,0,19,0,19,0,19,0,19]
+HELD counters [(1,257),(2,238),(3,17),(4,22)] 512
+PHASE 1 mixed 19 57 76 [0,0,19,0,0,0,19,0,0,0,19,0,0,0,19,0]
+HELD mixed [(1,257),(2,238),(3,17),(4,22)] 512
+PHASE 2 business 0 0 0 [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0]
+HELD business [(1,257),(2,238),(3,17),(4,22)] 512
+PHASE 2 counters 38 114 152 [0,19,0,19,0,19,0,19,0,19,0,19,0,19,0,19]
+HELD counters [(1,257),(2,238),(3,17),(4,22)] 512
+PHASE 2 mixed 19 57 76 [0,0,19,0,0,0,19,0,0,0,19,0,0,0,19,0]
+HELD mixed [(1,257),(2,238),(3,17),(4,22)] 512
+PHASE 3 business 0 0 0 [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0]
+HELD business [(1,257),(2,238),(3,17),(4,22)] 512
+PHASE 3 counters 38 114 152 [0,19,0,19,0,19,0,19,0,19,0,19,0,19,0,19]
+HELD counters [(1,257),(2,238),(3,17),(4,22)] 512
+PHASE 3 mixed 19 57 76 [0,0,19,0,0,0,19,0,0,0,19,0,0,0,19,0]
+HELD mixed [(1,257),(2,238),(3,17),(4,22)] 512
+CASE fresh process 1963264 background
+PREVIEW CacheNeedsReplay 1
+HELD OPEN [(1,257),(2,257),(3,17),(4,2)] 1944
+PHASE 0 background 0 0 0 [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0]
+HELD background [(1,257),(2,257),(3,17),(4,2)] 1944
+CASE fresh process 1963264 business
+PREVIEW CacheNeedsReplay 1
+HELD OPEN [(1,257),(2,238),(3,17),(4,22)] 512
+PHASE 0 business 0 0 0 [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0]
+HELD business [(1,257),(2,238),(3,17),(4,22)] 512
+PASS 555 receipts and identical cold placement and reads across immediate restart
+SHAPE handle5 128,128 514|235408|245238|9402035
+SECONDS_MAX_LIVE_BYTES handle 2032295 0.901 3410576
+CASE active handle 2032295 background
+HELD AT-CUT [(1,257),(2,257),(3,15),(4,17)] 22344
+WORK FirstSlice 0
+WORK AcceptedTurns 0
+WORK ConfirmedFXAI 1
+Worker FX Purchased, one order, two booking calls, one charge of 110300 cents. AI Done, one publication, no resend. Recovered 41 intents.
+WORK IntentsResolved 1
+HELD OPEN [(1,257),(2,257),(3,17),(4,21)] 3800
+PHASE 1 business 2 6 8 [0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1]
+HELD business [(1,257),(2,257),(3,17),(4,21)] 3800
+PHASE 1 counters 0 0 0 [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0]
+HELD counters [(1,257),(2,257),(3,17),(4,21)] 3800
+PHASE 1 mixed 1 3 4 [0,0,0,1,0,0,0,1,0,0,0,1,0,0,0,1]
+HELD mixed [(1,257),(2,257),(3,17),(4,21)] 3800
+PHASE 2 business 2 6 8 [0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1]
+HELD business [(1,257),(2,257),(3,17),(4,21)] 3800
+PHASE 2 counters 0 0 0 [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0]
+HELD counters [(1,257),(2,257),(3,17),(4,21)] 3800
+PHASE 2 mixed 1 3 4 [0,0,0,1,0,0,0,1,0,0,0,1,0,0,0,1]
+HELD mixed [(1,257),(2,257),(3,17),(4,21)] 3800
+PHASE 3 business 2 6 8 [0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1]
+HELD business [(1,257),(2,257),(3,17),(4,21)] 3800
+PHASE 3 counters 0 0 0 [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0]
+HELD counters [(1,257),(2,257),(3,17),(4,21)] 3800
+PHASE 3 mixed 1 3 4 [0,0,0,1,0,0,0,1,0,0,0,1,0,0,0,1]
+HELD mixed [(1,257),(2,257),(3,17),(4,21)] 3800
+CASE fresh handle 2032295 background
+PREVIEW CacheNeedsReplay 1
+HELD OPEN [(1,257),(2,257),(3,16),(4,22)] 4640
+PHASE 0 background 0 0 0 [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0]
+HELD background [(1,257),(2,257),(3,16),(4,22)] 4640
+CASE fresh handle 2032295 business
+PREVIEW CacheNeedsReplay 1
+HELD OPEN [(1,257),(2,256),(3,17),(4,22)] 2864
+PHASE 0 business 0 0 0 [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0]
+HELD business [(1,257),(2,256),(3,17),(4,22)] 2864
+PASS 555 receipts and identical cold placement and reads across immediate restart
+SHAPE process5 128,128 514|235408|245238|9402035
+SECONDS_MAX_LIVE_BYTES process 2032295 1.001 4287128
+CASE active process 2032295 background
+HELD AT-CUT [(1,257),(2,257),(3,15),(4,17)] 22351
+WORK FirstSlice 0
+WORK AcceptedTurns 0
+WORK ConfirmedFXAI 1
+Worker FX Purchased, one order, two booking calls, one charge of 110300 cents. AI Done, one publication, no resend. Recovered 41 intents.
+WORK IntentsResolved 1
+HELD OPEN [(1,257),(2,257),(3,17),(4,21)] 3807
+PHASE 1 business 2 6 8 [0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1]
+HELD business [(1,257),(2,257),(3,17),(4,21)] 3807
+PHASE 1 counters 0 0 0 [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0]
+HELD counters [(1,257),(2,257),(3,17),(4,21)] 3807
+PHASE 1 mixed 1 3 4 [0,0,0,1,0,0,0,1,0,0,0,1,0,0,0,1]
+HELD mixed [(1,257),(2,257),(3,17),(4,21)] 3807
+PHASE 2 business 2 6 8 [0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1]
+HELD business [(1,257),(2,257),(3,17),(4,21)] 3807
+PHASE 2 counters 0 0 0 [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0]
+HELD counters [(1,257),(2,257),(3,17),(4,21)] 3807
+PHASE 2 mixed 1 3 4 [0,0,0,1,0,0,0,1,0,0,0,1,0,0,0,1]
+HELD mixed [(1,257),(2,257),(3,17),(4,21)] 3807
+PHASE 3 business 2 6 8 [0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1]
+HELD business [(1,257),(2,257),(3,17),(4,21)] 3807
+PHASE 3 counters 0 0 0 [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0]
+HELD counters [(1,257),(2,257),(3,17),(4,21)] 3807
+PHASE 3 mixed 1 3 4 [0,0,0,1,0,0,0,1,0,0,0,1,0,0,0,1]
+HELD mixed [(1,257),(2,257),(3,17),(4,21)] 3807
+CASE fresh process 2032295 background
+PREVIEW CacheNeedsReplay 1
+HELD OPEN [(1,257),(2,257),(3,16),(4,22)] 4647
+PHASE 0 background 0 0 0 [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0]
+HELD background [(1,257),(2,257),(3,16),(4,22)] 4647
+CASE fresh process 2032295 business
+PREVIEW CacheNeedsReplay 1
+HELD OPEN [(1,257),(2,256),(3,17),(4,22)] 2871
+PHASE 0 business 0 0 0 [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0]
+HELD business [(1,257),(2,256),(3,17),(4,22)] 2871
+PASS 555 receipts and identical cold placement and reads across immediate restart
+SHAPE handle6 128,128 514|235408|245238|9402035
+SECONDS_MAX_LIVE_BYTES handle 2032296 1.006 3719952
+CASE active handle 2032296 background
+HELD AT-CUT [(1,257),(2,257),(3,15),(4,17)] 22352
+WORK FirstSlice 0
+WORK AcceptedTurns 0
+WORK ConfirmedFXAI 1
+Worker FX Purchased, one order, two booking calls, one charge of 110300 cents. AI Done, one publication, no resend. Recovered 41 intents.
+WORK IntentsResolved 1
+HELD OPEN [(1,257),(2,257),(3,17),(4,21)] 3808
+PHASE 1 business 2 6 8 [0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1]
+HELD business [(1,257),(2,257),(3,17),(4,21)] 3808
+PHASE 1 counters 0 0 0 [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0]
+HELD counters [(1,257),(2,257),(3,17),(4,21)] 3808
+PHASE 1 mixed 1 3 4 [0,0,0,1,0,0,0,1,0,0,0,1,0,0,0,1]
+HELD mixed [(1,257),(2,257),(3,17),(4,21)] 3808
+PHASE 2 business 2 6 8 [0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1]
+HELD business [(1,257),(2,257),(3,17),(4,21)] 3808
+PHASE 2 counters 0 0 0 [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0]
+HELD counters [(1,257),(2,257),(3,17),(4,21)] 3808
+PHASE 2 mixed 1 3 4 [0,0,0,1,0,0,0,1,0,0,0,1,0,0,0,1]
+HELD mixed [(1,257),(2,257),(3,17),(4,21)] 3808
+PHASE 3 business 2 6 8 [0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1]
+HELD business [(1,257),(2,257),(3,17),(4,21)] 3808
+PHASE 3 counters 0 0 0 [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0]
+HELD counters [(1,257),(2,257),(3,17),(4,21)] 3808
+PHASE 3 mixed 1 3 4 [0,0,0,1,0,0,0,1,0,0,0,1,0,0,0,1]
+HELD mixed [(1,257),(2,257),(3,17),(4,21)] 3808
+CASE fresh handle 2032296 background
+PREVIEW CacheNeedsReplay 1
+HELD OPEN [(1,257),(2,257),(3,16),(4,22)] 4648
+PHASE 0 background 0 0 0 [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0]
+HELD background [(1,257),(2,257),(3,16),(4,22)] 4648
+CASE fresh handle 2032296 business
+PREVIEW CacheNeedsReplay 1
+HELD OPEN [(1,257),(2,256),(3,17),(4,22)] 2872
+PHASE 0 business 0 0 0 [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0]
+HELD business [(1,257),(2,256),(3,17),(4,22)] 2872
+PASS 555 receipts and identical cold placement and reads across immediate restart
+SHAPE process6 128,128 514|235408|245238|9402035
+SECONDS_MAX_LIVE_BYTES process 2032296 1.6 3413008
+CASE active process 2032296 background
+HELD AT-CUT [(1,257),(2,257),(3,15),(4,17)] 22352
+WORK FirstSlice 0
+WORK AcceptedTurns 0
+WORK ConfirmedFXAI 1
+Worker FX Purchased, one order, two booking calls, one charge of 110300 cents. AI Done, one publication, no resend. Recovered 41 intents.
+WORK IntentsResolved 1
+HELD OPEN [(1,257),(2,257),(3,17),(4,21)] 3808
+PHASE 1 business 2 6 8 [0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1]
+HELD business [(1,257),(2,257),(3,17),(4,21)] 3808
+PHASE 1 counters 0 0 0 [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0]
+HELD counters [(1,257),(2,257),(3,17),(4,21)] 3808
+PHASE 1 mixed 1 3 4 [0,0,0,1,0,0,0,1,0,0,0,1,0,0,0,1]
+HELD mixed [(1,257),(2,257),(3,17),(4,21)] 3808
+PHASE 2 business 2 6 8 [0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1]
+HELD business [(1,257),(2,257),(3,17),(4,21)] 3808
+PHASE 2 counters 0 0 0 [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0]
+HELD counters [(1,257),(2,257),(3,17),(4,21)] 3808
+PHASE 2 mixed 1 3 4 [0,0,0,1,0,0,0,1,0,0,0,1,0,0,0,1]
+HELD mixed [(1,257),(2,257),(3,17),(4,21)] 3808
+PHASE 3 business 2 6 8 [0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1]
+HELD business [(1,257),(2,257),(3,17),(4,21)] 3808
+PHASE 3 counters 0 0 0 [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0]
+HELD counters [(1,257),(2,257),(3,17),(4,21)] 3808
+PHASE 3 mixed 1 3 4 [0,0,0,1,0,0,0,1,0,0,0,1,0,0,0,1]
+HELD mixed [(1,257),(2,257),(3,17),(4,21)] 3808
+CASE fresh process 2032296 background
+PREVIEW CacheNeedsReplay 1
+HELD OPEN [(1,257),(2,257),(3,16),(4,22)] 4648
+PHASE 0 background 0 0 0 [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0]
+HELD background [(1,257),(2,257),(3,16),(4,22)] 4648
+CASE fresh process 2032296 business
+PREVIEW CacheNeedsReplay 1
+HELD OPEN [(1,257),(2,256),(3,17),(4,22)] 2872
+PHASE 0 business 0 0 0 [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0]
+HELD business [(1,257),(2,256),(3,17),(4,22)] 2872
+PASS 555 receipts and identical cold placement and reads across immediate restart
+SHAPE handle7 128,128 514|235408|245238|9402035
+SECONDS_MAX_LIVE_BYTES handle 2034855 1.353 3400856
+CASE active handle 2034855 background
+HELD AT-CUT [(1,257),(2,257),(3,15),(4,17)] 24904
+WORK FirstSlice 0
+WORK AcceptedTurns 0
+WORK ConfirmedFXAI 1
+Worker FX Purchased, one order, two booking calls, one charge of 110300 cents. AI Done, one publication, no resend. Recovered 41 intents.
+WORK IntentsResolved 1
+HELD OPEN [(1,257),(2,257),(3,17),(4,21)] 6360
+PHASE 1 business 2 6 8 [0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1]
+HELD business [(1,257),(2,257),(3,17),(4,21)] 6360
+PHASE 1 counters 0 0 0 [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0]
+HELD counters [(1,257),(2,257),(3,17),(4,21)] 6360
+PHASE 1 mixed 1 3 4 [0,0,0,1,0,0,0,1,0,0,0,1,0,0,0,1]
+HELD mixed [(1,257),(2,257),(3,17),(4,21)] 6360
+PHASE 2 business 2 6 8 [0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1]
+HELD business [(1,257),(2,257),(3,17),(4,21)] 6360
+PHASE 2 counters 0 0 0 [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0]
+HELD counters [(1,257),(2,257),(3,17),(4,21)] 6360
+PHASE 2 mixed 1 3 4 [0,0,0,1,0,0,0,1,0,0,0,1,0,0,0,1]
+HELD mixed [(1,257),(2,257),(3,17),(4,21)] 6360
+PHASE 3 business 2 6 8 [0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1]
+HELD business [(1,257),(2,257),(3,17),(4,21)] 6360
+PHASE 3 counters 0 0 0 [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0]
+HELD counters [(1,257),(2,257),(3,17),(4,21)] 6360
+PHASE 3 mixed 1 3 4 [0,0,0,1,0,0,0,1,0,0,0,1,0,0,0,1]
+HELD mixed [(1,257),(2,257),(3,17),(4,21)] 6360
+CASE fresh handle 2034855 background
+PREVIEW CacheNeedsReplay 1
+HELD OPEN [(1,257),(2,257),(3,16),(4,22)] 7200
+PHASE 0 background 0 0 0 [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0]
+HELD background [(1,257),(2,257),(3,16),(4,22)] 7200
+CASE fresh handle 2034855 business
+PREVIEW CacheNeedsReplay 1
+HELD OPEN [(1,257),(2,256),(3,17),(4,22)] 5424
+PHASE 0 business 0 0 0 [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0]
+HELD business [(1,257),(2,256),(3,17),(4,22)] 5424
+PASS 555 receipts and identical cold placement and reads across immediate restart
+SHAPE process7 128,128 514|235408|245238|9402035
+SECONDS_MAX_LIVE_BYTES process 2034855 1.286 3569680
+CASE active process 2034855 background
+HELD AT-CUT [(1,257),(2,257),(3,15),(4,17)] 24911
+WORK FirstSlice 0
+WORK AcceptedTurns 0
+WORK ConfirmedFXAI 1
+Worker FX Purchased, one order, two booking calls, one charge of 110300 cents. AI Done, one publication, no resend. Recovered 41 intents.
+WORK IntentsResolved 1
+HELD OPEN [(1,257),(2,257),(3,17),(4,21)] 6367
+PHASE 1 business 2 6 8 [0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1]
+HELD business [(1,257),(2,257),(3,17),(4,21)] 6367
+PHASE 1 counters 0 0 0 [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0]
+HELD counters [(1,257),(2,257),(3,17),(4,21)] 6367
+PHASE 1 mixed 1 3 4 [0,0,0,1,0,0,0,1,0,0,0,1,0,0,0,1]
+HELD mixed [(1,257),(2,257),(3,17),(4,21)] 6367
+PHASE 2 business 2 6 8 [0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1]
+HELD business [(1,257),(2,257),(3,17),(4,21)] 6367
+PHASE 2 counters 0 0 0 [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0]
+HELD counters [(1,257),(2,257),(3,17),(4,21)] 6367
+PHASE 2 mixed 1 3 4 [0,0,0,1,0,0,0,1,0,0,0,1,0,0,0,1]
+HELD mixed [(1,257),(2,257),(3,17),(4,21)] 6367
+PHASE 3 business 2 6 8 [0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1]
+HELD business [(1,257),(2,257),(3,17),(4,21)] 6367
+PHASE 3 counters 0 0 0 [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0]
+HELD counters [(1,257),(2,257),(3,17),(4,21)] 6367
+PHASE 3 mixed 1 3 4 [0,0,0,1,0,0,0,1,0,0,0,1,0,0,0,1]
+HELD mixed [(1,257),(2,257),(3,17),(4,21)] 6367
+CASE fresh process 2034855 background
+PREVIEW CacheNeedsReplay 1
+HELD OPEN [(1,257),(2,257),(3,16),(4,22)] 7207
+PHASE 0 background 0 0 0 [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0]
+HELD background [(1,257),(2,257),(3,16),(4,22)] 7207
+CASE fresh process 2034855 business
+PREVIEW CacheNeedsReplay 1
+HELD OPEN [(1,257),(2,256),(3,17),(4,22)] 5431
+PHASE 0 business 0 0 0 [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0]
+HELD business [(1,257),(2,256),(3,17),(4,22)] 5431
+PASS 555 receipts and identical cold placement and reads across immediate restart
+SHAPE handle8 128,128 514|235408|245238|9402035
+SECONDS_MAX_LIVE_BYTES handle 2034856 1.308 4286232
+CASE active handle 2034856 background
+HELD AT-CUT [(1,257),(2,257),(3,15),(4,17)] 24912
+WORK FirstSlice 0
+WORK AcceptedTurns 0
+WORK ConfirmedFXAI 0
+Worker FX Purchased, one order, two booking calls, one charge of 110300 cents. AI Done, one publication, no resend. Recovered 41 intents.
+WORK IntentsResolved 0
+HELD OPEN [(1,257),(2,257),(3,17),(4,22)] 0
+PHASE 1 business 0 0 0 [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0]
+HELD business [(1,257),(2,257),(3,17),(4,22)] 0
+PHASE 1 counters 0 0 0 [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0]
+HELD counters [(1,257),(2,257),(3,17),(4,22)] 0
+PHASE 1 mixed 0 0 0 [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0]
+HELD mixed [(1,257),(2,257),(3,17),(4,22)] 0
+PHASE 2 business 0 0 0 [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0]
+HELD business [(1,257),(2,257),(3,17),(4,22)] 0
+PHASE 2 counters 0 0 0 [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0]
+HELD counters [(1,257),(2,257),(3,17),(4,22)] 0
+PHASE 2 mixed 0 0 0 [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0]
+HELD mixed [(1,257),(2,257),(3,17),(4,22)] 0
+PHASE 3 business 0 0 0 [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0]
+HELD business [(1,257),(2,257),(3,17),(4,22)] 0
+PHASE 3 counters 0 0 0 [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0]
+HELD counters [(1,257),(2,257),(3,17),(4,22)] 0
+PHASE 3 mixed 0 0 0 [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0]
+HELD mixed [(1,257),(2,257),(3,17),(4,22)] 0
+CASE fresh handle 2034856 background
+PREVIEW CacheMatched 4 254357 2034856
+HELD OPEN [(1,257),(2,257),(3,17),(4,22)] 0
+PHASE 0 background 0 0 0 [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0]
+HELD background [(1,257),(2,257),(3,17),(4,22)] 0
+CASE fresh handle 2034856 business
+PREVIEW CacheMatched 4 254357 2034856
+HELD OPEN [(1,257),(2,257),(3,17),(4,22)] 0
+PHASE 0 business 0 0 0 [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0]
+HELD business [(1,257),(2,257),(3,17),(4,22)] 0
+PASS 555 receipts and identical cold placement and reads across immediate restart
+SHAPE process8 128,128 514|235408|245238|9402035
+SECONDS_MAX_LIVE_BYTES process 2034856 1.507 3489752
+CASE active process 2034856 background
+HELD AT-CUT [(1,257),(2,257),(3,15),(4,17)] 24912
+WORK FirstSlice 0
+WORK AcceptedTurns 0
+WORK ConfirmedFXAI 0
+Worker FX Purchased, one order, two booking calls, one charge of 110300 cents. AI Done, one publication, no resend. Recovered 41 intents.
+WORK IntentsResolved 0
+HELD OPEN [(1,257),(2,257),(3,17),(4,22)] 0
+PHASE 1 business 0 0 0 [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0]
+HELD business [(1,257),(2,257),(3,17),(4,22)] 0
+PHASE 1 counters 0 0 0 [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0]
+HELD counters [(1,257),(2,257),(3,17),(4,22)] 0
+PHASE 1 mixed 0 0 0 [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0]
+HELD mixed [(1,257),(2,257),(3,17),(4,22)] 0
+PHASE 2 business 0 0 0 [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0]
+HELD business [(1,257),(2,257),(3,17),(4,22)] 0
+PHASE 2 counters 0 0 0 [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0]
+HELD counters [(1,257),(2,257),(3,17),(4,22)] 0
+PHASE 2 mixed 0 0 0 [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0]
+HELD mixed [(1,257),(2,257),(3,17),(4,22)] 0
+PHASE 3 business 0 0 0 [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0]
+HELD business [(1,257),(2,257),(3,17),(4,22)] 0
+PHASE 3 counters 0 0 0 [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0]
+HELD counters [(1,257),(2,257),(3,17),(4,22)] 0
+PHASE 3 mixed 0 0 0 [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0]
+HELD mixed [(1,257),(2,257),(3,17),(4,22)] 0
+CASE fresh process 2034856 background
+PREVIEW CacheMatched 4 254357 2034856
+HELD OPEN [(1,257),(2,257),(3,17),(4,22)] 0
+PHASE 0 background 0 0 0 [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0]
+HELD background [(1,257),(2,257),(3,17),(4,22)] 0
+CASE fresh process 2034856 business
+PREVIEW CacheMatched 4 254357 2034856
+HELD OPEN [(1,257),(2,257),(3,17),(4,22)] 0
+PHASE 0 business 0 0 0 [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0]
+HELD business [(1,257),(2,257),(3,17),(4,22)] 0
+PASS 555 receipts and identical cold placement and reads across immediate restart

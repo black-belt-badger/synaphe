@@ -1,0 +1,94 @@
+Build profile: -w ghc-9.10.3 -O1
+In order, the following will be built (use -v for more details):
+ - synaphe-0.8.18.0 (test:regression) (ephemeral targets)
+ - synaphe-driver-test-0.8.18.0 (test:external-driver) (ephemeral targets)
+ - synaphe-sqlite-0.8.18.0 (test:sqlite-conformance) (ephemeral targets)
+Preprocessing test suite 'regression' for synaphe-0.8.18.0...
+Preprocessing test suite 'external-driver' for synaphe-driver-test-0.8.18.0...
+Building test suite 'external-driver' for synaphe-driver-test-0.8.18.0...
+Preprocessing test suite 'sqlite-conformance' for synaphe-sqlite-0.8.18.0...
+Building test suite 'sqlite-conformance' for synaphe-sqlite-0.8.18.0...
+Building test suite 'regression' for synaphe-0.8.18.0...
+Running 1 test suites...
+Test suite sqlite-conformance: RUNNING...
+Running 1 test suites...
+Test suite external-driver: RUNNING...
+Running 1 test suites...
+External driver: gate sampled last, duplicate resolved first, replay preserved sparse allocation.
+External driver: suffix equivalence, gaps, prefix key reuse, registration and epoch checked.
+External driver: rejected missing, duplicate, reordered, wrong-epoch and malformed records.
+Storage: all nine commands passed lost responses before and after commit, including data-only reopens.
+Storage: competing starts, ordered work, scoped admission, bounded discovery and 32 Begin copies with one callback.
+Storage: expired position restored cancellation priority, due timer won the tie, and malformed plans left mail intact.
+Storage: pinned lookup, atomic overlapping ownership, negative replay and epoch fencing.
+Storage: bounded work, authority-qualified dispatch, takeover, stable retry key and evidence pages.
+Storage: uncertain NoRepeat Begin suppressed both callbacks and led to reconciliation.
+Storage: intervening tail survived, changed head rejected stale plan, live grant survived restart.
+Receiver holds before acquisition and after Begin preserved exposure without a callback.
+Worker passed busy inbox, cut, capacity, grant continuation, deferred admission, cursor wrap and lost Begin/Finish.
+Recovery passed abandoned replacement vs first grant, deadline, restart, backoff and late proof.
+Test suite regression: RUNNING...
+Test suite external-driver: PASS
+Test suite logged to:
+$RELEASE/.build/packages.RuNZymhb/dist-newstyle/build/x86_64-linux/ghc-9.10.3/synaphe-driver-test-0.8.18.0/t/external-driver/test/synaphe-driver-test-0.8.18.0-external-driver.log
+1 of 1 test suites (1 of 1 test cases) passed.
+Storage: nine v0.6.0 application frames passed. Historical approval caught a round-trip-preserving codec swap.
+Storage: all nine commands passed lost responses before and after commit, including data-only reopens.
+Storage: competing starts, ordered work, scoped admission, bounded discovery and 32 Begin copies with one callback.
+Storage: expired position restored cancellation priority, due timer won the tie, and malformed plans left mail intact.
+Storage: pinned lookup, atomic overlapping ownership, negative replay and epoch fencing.
+Storage: bounded work, authority-qualified dispatch, takeover, stable retry key and evidence pages.
+Storage: uncertain NoRepeat Begin suppressed both callbacks and led to reconciliation.
+Storage: intervening tail survived, changed head rejected stale plan, live grant survived restart.
+Receiver holds before acquisition and after Begin preserved exposure without a callback.
+Worker passed busy inbox, cut, capacity, grant continuation, deferred admission, cursor wrap and lost Begin/Finish.
+Recovery passed abandoned replacement vs first grant, deadline, restart, backoff and late proof.
+Storage: takeover, stale completion, stable bytes, frame drift, unavailable definitions and invalid archives.
+Worker FX Purchased, one order, two booking calls, one charge of 110300 cents. AI Done, one publication, no resend. Recovered 41 intents.
+Busy passed: 100 two-worker races, ordering, cancellation, deadline, intake, recovery and exception isolation.
+Inbox passed: identity, immutable positions, rejection, timers, dispatch, concurrent recovery, AI and FX.
+Policy passed: 16 capability checks, independent retry, takeover and detachment, atomic rejection.
+Approval separation passed: channels, both cutoff orders, bounded grants, 6 replayed publisher schedules.
+Completion passed: 12 schedules, atomic cleanup, stale grants, receipts, evidence and replay drift.
+Cancellation passed: FX and AI, leased expiry, prior attempts, replay and 100 concurrent races.
+Ownership passed: one fill cannot fund two invoices, independent orders, 32-way race and atomic resource sets.
+Identity passed: two controls, 32-way starts and claims, conflicts, validation and terminal retries.
+FX passed: atomic enqueue, one winner, zombie completion, expiry and send-by.
+Approval passed: unused takeover, crash after start, review and late evidence.
+Generation passed: expiry without takeover, fresh retry, stable key, monotone fence.
+Receiver matrix passed: four receiver contracts in both arrival orders.
+Refusal passed: both winners, missing evidence, lost responses and key binding.
+Catch-up passed: FX expiry, late prompt, silent model, equal tick and cascading timers.
+Passed fixed approval history and reproduced the two-worker boundary.
+Passed 48 FX comparisons at 798 replay splits.
+Passed approval, timer, lifecycle and protocol regressions at 292 additional splits.
+Covered 140 deadline, queue delay and reply timeout combinations.
+Test suite regression: PASS
+Test suite logged to:
+$RELEASE/.build/packages.RuNZymhb/dist-newstyle/build/x86_64-linux/ghc-9.10.3/synaphe-0.8.18.0/t/regression/noopt/test/synaphe-0.8.18.0-regression.log
+1 of 1 test suites (1 of 1 test cases) passed.
+SQLite 3.45.0, journal delete, verified synchronous=EXTRA on driver connections.
+SQLite: initialization, authority, epoch, missing definition and lost owner index checked.
+SQLite: persisted floor, named clock domain and clock-independent receipt replay.
+SQLite: proved rollback before commit, uncertainty after commit, missing ledger rejected.
+SQLite: a real SQL abort rolled back ownership and start, stale handles fenced.
+SQLite: writer-free retry, real busy COMMIT, rollback proof, lost cleanup, same COMMIT retry, lost acknowledgement and cancellation.
+SQLite: replay trace [Rebuild (Run 1) 33,Gate,RetryHead,Extend (Run 1) 1,Gate,Extend (Run 1) 0,Gate]. Independent writer committed during cold preparation.
+SQLite: four indexed answers at one run head, no replay during discovery.
+SQLite: capped candidate reads, fixed sweep, tied deadlines, alien and invalid cursors.
+SQLite: mixed immediate and future candidates, equal-time seeks and subsequent deadlines.
+SQLite: missing schema or witness refused. No silent reinitialization.
+Storage: all nine commands passed lost responses before and after commit, including data-only reopens.
+Storage: competing starts, ordered work, scoped admission, bounded discovery and 32 Begin copies with one callback.
+Storage: expired position restored cancellation priority, due timer won the tie, and malformed plans left mail intact.
+Storage: pinned lookup, atomic overlapping ownership, negative replay and epoch fencing.
+Storage: bounded work, authority-qualified dispatch, takeover, stable retry key and evidence pages.
+Storage: uncertain NoRepeat Begin suppressed both callbacks and led to reconciliation.
+Storage: intervening tail survived, changed head rejected stale plan, live grant survived restart.
+Receiver holds before acquisition and after Begin preserved exposure without a callback.
+Worker passed busy inbox, cut, capacity, grant continuation, deferred admission, cursor wrap and lost Begin/Finish.
+Recovery passed abandoned replacement vs first grant, deadline, restart, backoff and late proof.
+Test suite sqlite-conformance: PASS
+Test suite logged to:
+$RELEASE/.build/packages.RuNZymhb/dist-newstyle/build/x86_64-linux/ghc-9.10.3/synaphe-sqlite-0.8.18.0/t/sqlite-conformance/test/synaphe-sqlite-0.8.18.0-sqlite-conformance.log
+1 of 1 test suites (1 of 1 test cases) passed.
