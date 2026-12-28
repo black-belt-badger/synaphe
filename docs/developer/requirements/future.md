@@ -1,3 +1,3 @@
 # Future requirements
 
-Track upstream evidence and candidate EARS requirements in research issues #1 and #2. Model recovery assumptions in #3 before promoting guarantees into current requirements.
+Exercise the public worker against the recorded recovery schedules in [#13](https://github.com/black-belt-badger/synaphe/issues/13). The upstream comparison issues were retired. Use independently built application workflows to drive further API changes.

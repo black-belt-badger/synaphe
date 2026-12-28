@@ -1,6 +1,6 @@
 # Synaphe architecture
 
-The repository split was agreed on 25 December 2026. Runtime behaviour below is proposed. A workflow describes how state changes. An agent is a workflow in which a model can propose the next action. The application owns the use case, business data and authority to execute that action.
+The repository split was agreed on 25 December 2026. The root package implements the v0.8.18 workflow engine. Cross-repository application assembly below describes the intended integration. A workflow describes how state changes. An agent is a workflow in which a model can propose the next action. The application owns the use case, business data and authority to execute that action.
 
 Read the [full architectural analysis](langchain-langgraph-and-synaphe.md) for the upstream call paths, design rationale, Haskell sketches and verification strategy.
 
@@ -13,7 +13,7 @@ Read the [full architectural analysis](langchain-langgraph-and-synaphe.md) for t
 | [synaphe-persistence](https://github.com/black-belt-badger/synaphe-persistence) | Checkpoint storage implementations and adapter conformance tests |
 | [synaphe-demo](https://github.com/black-belt-badger/synaphe-demo) | Executables, application policy, business records and integration examples |
 
-Each repository builds independently today. This diagram shows the intended dependencies once the libraries expose usable APIs. Arrows point from consumers to dependencies.
+Each repository builds independently today. This diagram shows the intended dependencies as the agent and persistence packages adopt the engine. Arrows point from consumers to dependencies.
 
 ```mermaid
 flowchart BT
@@ -93,6 +93,6 @@ The [v0.8.18 reference experiment](../../../research/synaphe-v0.8.18/HANDOFF.md)
 
 ## Evidence and governance
 
-Study [LangChain provider and agent boundaries](https://github.com/black-belt-badger/synaphe/issues/1) and [LangGraph execution](https://github.com/black-belt-badger/synaphe/issues/2). Translate observed traces into proposed EARS requirements. The [#3 checks](../../../verification/quint/README.md) exercise crash schedules and export regression cases. A portable scenario can be run against TypeScript, a Java reference and Haskell.
+The [Quint checks](../../../verification/quint/README.md) exercise crash schedules and export regression cases. Engine changes are also checked through the [independent review application](../../../examples/review/Main.hs).
 
 Record accepted decisions and reversals in [project history](../../../.agents/past.md), effective requirements in [current state](../../../.agents/present.md), and proposals in [future requirements](../requirements/future.md). Review diagrams alongside changes to these boundaries.
