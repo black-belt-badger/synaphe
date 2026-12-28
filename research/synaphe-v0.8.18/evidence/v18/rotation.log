@@ -1,0 +1,69 @@
+PostgreSQL 17.12 (Debian 17.12-0+deb13u1) on x86_64-pc-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit
+SETTINGS on|on|128MB|1GB
+SEED 1 128
+SEED 2 53
+STAGED 0.375
+SHAPE releasehandle 128,53 364|166472|173396|9238195
+CASE release handle 1331776
+Worker FX Purchased, one order, two booking calls, one charge of 110300 cents. AI Done, one publication, no resend. Recovered 41 intents.
+ROTATE handle 8 269 205 [1331600,1331600] 2663552
+ROTATE handle 16 328 369 [1331600,1331600] 2663552
+ROTATE handle 24 369 449 [1331776,541736] 2663552
+ROTATE handle 64 731 449 [1331776,541736] 2663552
+PASS 405 receipts, simultaneous reversal and rotation
+SHAPE releaseprocess 128,53 364|166472|173396|9238195
+CASE release process 1331776
+Worker FX Purchased, one order, two booking calls, one charge of 110300 cents. AI Done, one publication, no resend. Recovered 41 intents.
+ROTATE process 8 269 1719 [1331600,0] 1331776
+ROTATE process 16 328 3331 [1331600,0] 1331776
+ROTATE process 24 369 4943 [1331776,0] 1331776
+ROTATE process 64 6498 5177 [789560,541736] 1331776
+PASS 405 receipts, simultaneous reversal and rotation
+SHAPE singlehandle 128,53 364|166472|173396|9238195
+CASE single handle 1331776
+Worker FX Purchased, one order, two booking calls, one charge of 110300 cents. AI Done, one publication, no resend. Recovered 41 intents.
+ROTATE handle 8 269 205 [1331600,1331600] 2663552
+ROTATE handle 16 328 369 [1331600,1331600] 2663552
+ROTATE handle 24 492 533 [1331600,1331600] 2663552
+ROTATE handle 64 533 613 [1331776,541736] 2663552
+PASS 405 receipts, simultaneous reversal and rotation
+SHAPE singleprocess 128,53 364|166472|173396|9238195
+CASE single process 1331776
+Worker FX Purchased, one order, two booking calls, one charge of 110300 cents. AI Done, one publication, no resend. Recovered 41 intents.
+ROTATE process 8 269 1719 [1331600,0] 1331776
+ROTATE process 16 328 3331 [1331600,0] 1331776
+ROTATE process 24 492 4943 [1331600,0] 1331776
+ROTATE process 64 533 13003 [1331776,0] 1331776
+PASS 405 receipts, simultaneous reversal and rotation
+SHAPE coldhandle 128,53 364|166472|173396|9238195
+CASE cold handle 1331776
+Worker FX Purchased, one order, two booking calls, one charge of 110300 cents. AI Done, one publication, no resend. Recovered 41 intents.
+ROTATE handle 8 269 205 [1331600,1331600] 2663552
+ROTATE handle 16 328 369 [1331600,1331600] 2663552
+ROTATE handle 24 410 449 [1331776,541736] 2663552
+ROTATE handle 64 731 449 [1331776,541736] 2663552
+PASS 405 receipts, simultaneous reversal and rotation
+SHAPE coldprocess 128,53 364|166472|173396|9238195
+CASE cold process 1331776
+Worker FX Purchased, one order, two booking calls, one charge of 110300 cents. AI Done, one publication, no resend. Recovered 41 intents.
+ROTATE process 8 269 1719 [1331600,0] 1331776
+ROTATE process 16 328 3331 [1331600,0] 1331776
+ROTATE process 24 410 4943 [1331776,0] 1331776
+ROTATE process 64 1582 12231 [1244856,85976] 1331776
+PASS 405 receipts, simultaneous reversal and rotation
+SHAPE v18handle 128,53 364|166472|173396|9238195
+CASE v18 handle 1331776
+Worker FX Purchased, one order, two booking calls, one charge of 110300 cents. AI Done, one publication, no resend. Recovered 41 intents.
+ROTATE handle 8 269 205 [1331600,1331600] 2663552
+ROTATE handle 16 328 369 [1331600,1331600] 2663552
+ROTATE handle 24 492 533 [1331600,1331600] 2663552
+ROTATE handle 64 533 613 [1331776,541736] 2663552
+PASS 405 receipts, simultaneous reversal and rotation
+SHAPE v18process 128,53 364|166472|173396|9238195
+CASE v18 process 1331776
+Worker FX Purchased, one order, two booking calls, one charge of 110300 cents. AI Done, one publication, no resend. Recovered 41 intents.
+ROTATE process 8 269 1719 [1331600,0] 1331776
+ROTATE process 16 328 3331 [1331600,0] 1331776
+ROTATE process 24 492 4943 [1331600,0] 1331776
+ROTATE process 64 533 13003 [1331776,0] 1331776
+PASS 405 receipts, simultaneous reversal and rotation

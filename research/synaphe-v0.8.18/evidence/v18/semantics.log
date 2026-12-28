@@ -1,0 +1,135 @@
+PASS changed codec configuration refused
+PostgreSQL 17.12 (Debian 17.12-0+deb13u1) on x86_64-pc-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit
+SETTINGS on|on|128MB|1GB
+CASE 8 normal
+PASS CUT 34 both variants agree vs fixed replay at samples 8,9,10
+PASS FX second finish RecordedOutcome
+PASS all six baseline cuts 34..39, both variants agree at samples 8..10
+PASS PRE AI cut 39 Mail (Message "press" "publisher" "42") (Position 8 (SeqNo 4)) both self-checks matched, projections equal, divergence vs fixed replay False
+PASS PRE FX cut 40 Mail (Message "shop" "budget" "finish") (Position 8 (SeqNo 3)) both self-checks matched, projections equal, divergence vs fixed replay False
+PASS worker normal FX Purchased one order, two same-key finish calls, budget v2 spend 110300 AI Done one tool dispatch, publications 1 41 resolved intents
+PASS FINAL reference replay and receipt count 41
+PASS identical ordered receipt rows through immediate PostgreSQL restart
+CASE 8 refuse
+PASS CUT 34 both variants agree vs fixed replay at samples 8,9,10
+PASS FX second finish RecordedOutcome
+PASS all six baseline cuts 34..39, both variants agree at samples 8..10
+PASS PRE AI cut 39 Mail (Message "press" "publisher" "42") (Position 8 (SeqNo 4)) both self-checks matched, projections equal, divergence vs fixed replay False
+PASS PRE FX cut 40 Mail (Message "shop" "budget" "finish") (Position 8 (SeqNo 3)) both self-checks matched, projections equal, divergence vs fixed replay False
+PASS worker refuse FX Purchased one order, two same-key finish calls, budget v2 spend 110300 AI ExecutionExcluded one tool dispatch, publications 0 41 resolved intents
+PASS FINAL reference replay and receipt count 41
+PASS identical ordered receipt rows through immediate PostgreSQL restart
+CASE 8 release
+PASS CUT 34 both variants agree vs fixed replay at samples 8,9,10
+PASS FX second finish RecordedOutcome
+PASS all six baseline cuts 34..39, both variants agree at samples 8..10
+PASS PRE AI cut 39 Mail (Message "press" "publisher" "42") (Position 8 (SeqNo 4)) both self-checks matched, projections equal, divergence vs fixed replay False
+PASS PRE FX cut 40 Mail (Message "shop" "budget" "finish") (Position 8 (SeqNo 3)) both self-checks matched, projections equal, divergence vs fixed replay False
+PASS worker release FX Returned one order, two same-key finish calls, budget v2 spend 0 AI Done one tool dispatch, publications 1 41 resolved intents
+PASS FINAL reference replay and receipt count 41
+PASS identical ordered receipt rows through immediate PostgreSQL restart
+CASE 8 both
+PASS CUT 34 both variants agree vs fixed replay at samples 8,9,10
+PASS FX second finish RecordedOutcome
+PASS all six baseline cuts 34..39, both variants agree at samples 8..10
+PASS PRE AI cut 39 Mail (Message "press" "publisher" "42") (Position 8 (SeqNo 4)) both self-checks matched, projections equal, divergence vs fixed replay False
+PASS PRE FX cut 40 Mail (Message "shop" "budget" "finish") (Position 8 (SeqNo 3)) both self-checks matched, projections equal, divergence vs fixed replay False
+PASS worker both FX Returned one order, two same-key finish calls, budget v2 spend 0 AI ExecutionExcluded one tool dispatch, publications 0 41 resolved intents
+PASS FINAL reference replay and receipt count 41
+PASS identical ordered receipt rows through immediate PostgreSQL restart
+CASE 9 normal
+PASS CUT 34 both variants agree vs fixed replay at samples 8,9,10
+PASS FX second finish RecordedOutcome
+PASS frozen late plan 9 normal 39
+PASS PRE AI cut 39 Due (TimerRef (Response (Attempt (Label "tool") 1)) (Rev 6)) 9 both self-checks matched, projections equal, divergence vs fixed replay False
+PASS frozen late plan 9 normal 40
+PASS PRE FX cut 40 Mail (Message "shop" "budget" "finish") (Position 9 (SeqNo 3)) both self-checks matched, projections equal, divergence vs fixed replay True
+PASS frozen late plan 9 normal 41
+PASS PRE AI cut 41 Mail (Message "press" "publisher" "42") (Position 9 (SeqNo 4)) both self-checks matched, projections equal, divergence vs fixed replay True
+PASS worker normal FX Purchased one order, two same-key finish calls, budget v2 spend 110300 AI Done one tool dispatch, publications 1 42 resolved intents
+PASS FINAL reference replay and receipt count 42
+PASS identical ordered receipt rows through immediate PostgreSQL restart
+CASE 9 refuse
+PASS CUT 34 both variants agree vs fixed replay at samples 8,9,10
+PASS FX second finish RecordedOutcome
+PASS frozen late plan 9 refuse 39
+PASS PRE AI cut 39 Due (TimerRef (Response (Attempt (Label "tool") 1)) (Rev 6)) 9 both self-checks matched, projections equal, divergence vs fixed replay False
+PASS frozen late plan 9 refuse 40
+PASS PRE FX cut 40 Mail (Message "shop" "budget" "finish") (Position 9 (SeqNo 3)) both self-checks matched, projections equal, divergence vs fixed replay True
+PASS frozen late plan 9 refuse 41
+PASS PRE AI cut 41 Mail (Message "press" "publisher" "42") (Position 9 (SeqNo 4)) both self-checks matched, projections equal, divergence vs fixed replay True
+PASS worker refuse FX Purchased one order, two same-key finish calls, budget v2 spend 110300 AI ExecutionExcluded one tool dispatch, publications 0 42 resolved intents
+PASS FINAL reference replay and receipt count 42
+PASS identical ordered receipt rows through immediate PostgreSQL restart
+CASE 9 release
+PASS CUT 34 both variants agree vs fixed replay at samples 8,9,10
+PASS FX second finish RecordedOutcome
+PASS frozen late plan 9 release 39
+PASS PRE AI cut 39 Due (TimerRef (Response (Attempt (Label "tool") 1)) (Rev 6)) 9 both self-checks matched, projections equal, divergence vs fixed replay False
+PASS frozen late plan 9 release 40
+PASS PRE FX cut 40 Mail (Message "shop" "budget" "finish") (Position 9 (SeqNo 3)) both self-checks matched, projections equal, divergence vs fixed replay True
+PASS frozen late plan 9 release 41
+PASS PRE AI cut 41 Mail (Message "press" "publisher" "42") (Position 9 (SeqNo 4)) both self-checks matched, projections equal, divergence vs fixed replay True
+PASS worker release FX Returned one order, two same-key finish calls, budget v2 spend 0 AI Done one tool dispatch, publications 1 42 resolved intents
+PASS FINAL reference replay and receipt count 42
+PASS identical ordered receipt rows through immediate PostgreSQL restart
+CASE 9 both
+PASS CUT 34 both variants agree vs fixed replay at samples 8,9,10
+PASS FX second finish RecordedOutcome
+PASS frozen late plan 9 both 39
+PASS PRE AI cut 39 Due (TimerRef (Response (Attempt (Label "tool") 1)) (Rev 6)) 9 both self-checks matched, projections equal, divergence vs fixed replay False
+PASS frozen late plan 9 both 40
+PASS PRE FX cut 40 Mail (Message "shop" "budget" "finish") (Position 9 (SeqNo 3)) both self-checks matched, projections equal, divergence vs fixed replay True
+PASS frozen late plan 9 both 41
+PASS PRE AI cut 41 Mail (Message "press" "publisher" "42") (Position 9 (SeqNo 4)) both self-checks matched, projections equal, divergence vs fixed replay True
+PASS worker both FX Returned one order, two same-key finish calls, budget v2 spend 0 AI ExecutionExcluded one tool dispatch, publications 0 42 resolved intents
+PASS FINAL reference replay and receipt count 42
+PASS identical ordered receipt rows through immediate PostgreSQL restart
+CASE 10 normal
+PASS CUT 34 both variants agree vs fixed replay at samples 8,9,10
+PASS FX second finish LostAuthority
+PASS frozen late plan 10 normal 39
+PASS PRE AI cut 39 Due (TimerRef (Response (Attempt (Label "tool") 1)) (Rev 6)) 9 both self-checks matched, projections equal, divergence vs fixed replay False
+PASS frozen late plan 10 normal 40
+PASS PRE FX cut 40 Mail (Message "shop" "budget" "finish") (Position 10 (SeqNo 3)) both self-checks matched, projections equal, divergence vs fixed replay True
+PASS frozen late plan 10 normal 41
+PASS PRE AI cut 41 Mail (Message "press" "publisher" "42") (Position 10 (SeqNo 4)) both self-checks matched, projections equal, divergence vs fixed replay True
+PASS worker normal FX Purchased one order, two same-key finish calls, budget v2 spend 110300 AI Done one tool dispatch, publications 1 42 resolved intents
+PASS FINAL reference replay and receipt count 42
+PASS identical ordered receipt rows through immediate PostgreSQL restart
+CASE 10 refuse
+PASS CUT 34 both variants agree vs fixed replay at samples 8,9,10
+PASS FX second finish LostAuthority
+PASS frozen late plan 10 refuse 39
+PASS PRE AI cut 39 Due (TimerRef (Response (Attempt (Label "tool") 1)) (Rev 6)) 9 both self-checks matched, projections equal, divergence vs fixed replay False
+PASS frozen late plan 10 refuse 40
+PASS PRE FX cut 40 Mail (Message "shop" "budget" "finish") (Position 10 (SeqNo 3)) both self-checks matched, projections equal, divergence vs fixed replay True
+PASS frozen late plan 10 refuse 41
+PASS PRE AI cut 41 Mail (Message "press" "publisher" "42") (Position 10 (SeqNo 4)) both self-checks matched, projections equal, divergence vs fixed replay True
+PASS worker refuse FX Purchased one order, two same-key finish calls, budget v2 spend 110300 AI ExecutionExcluded one tool dispatch, publications 0 42 resolved intents
+PASS FINAL reference replay and receipt count 42
+PASS identical ordered receipt rows through immediate PostgreSQL restart
+CASE 10 release
+PASS CUT 34 both variants agree vs fixed replay at samples 8,9,10
+PASS FX second finish LostAuthority
+PASS frozen late plan 10 release 39
+PASS PRE AI cut 39 Due (TimerRef (Response (Attempt (Label "tool") 1)) (Rev 6)) 9 both self-checks matched, projections equal, divergence vs fixed replay False
+PASS frozen late plan 10 release 40
+PASS PRE FX cut 40 Mail (Message "shop" "budget" "finish") (Position 10 (SeqNo 3)) both self-checks matched, projections equal, divergence vs fixed replay True
+PASS frozen late plan 10 release 41
+PASS PRE AI cut 41 Mail (Message "press" "publisher" "42") (Position 10 (SeqNo 4)) both self-checks matched, projections equal, divergence vs fixed replay True
+PASS worker release FX Returned one order, two same-key finish calls, budget v2 spend 0 AI Done one tool dispatch, publications 1 42 resolved intents
+PASS FINAL reference replay and receipt count 42
+PASS identical ordered receipt rows through immediate PostgreSQL restart
+CASE 10 both
+PASS CUT 34 both variants agree vs fixed replay at samples 8,9,10
+PASS FX second finish LostAuthority
+PASS frozen late plan 10 both 39
+PASS PRE AI cut 39 Due (TimerRef (Response (Attempt (Label "tool") 1)) (Rev 6)) 9 both self-checks matched, projections equal, divergence vs fixed replay False
+PASS frozen late plan 10 both 40
+PASS PRE FX cut 40 Mail (Message "shop" "budget" "finish") (Position 10 (SeqNo 3)) both self-checks matched, projections equal, divergence vs fixed replay True
+PASS frozen late plan 10 both 41
+PASS PRE AI cut 41 Mail (Message "press" "publisher" "42") (Position 10 (SeqNo 4)) both self-checks matched, projections equal, divergence vs fixed replay True
+PASS worker both FX Returned one order, two same-key finish calls, budget v2 spend 0 AI ExecutionExcluded one tool dispatch, publications 0 42 resolved intents
+PASS FINAL reference replay and receipt count 42
+PASS identical ordered receipt rows through immediate PostgreSQL restart

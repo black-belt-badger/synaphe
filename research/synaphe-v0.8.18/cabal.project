@@ -1,0 +1,3 @@
+packages: . sqlite driver-test postgresql
+package synaphe
+  optimization: False

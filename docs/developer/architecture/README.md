@@ -89,6 +89,8 @@ In the research example EDGAR provides the filing, Ollama analyses it and the ap
 
 A crash after publication and before recording its outcome makes a retry ambiguous. The model will compare plain retry with an external service that deduplicates a stable action ID. Approval, concurrent resumes, failure and cancellation require explicit semantics before they become runtime guarantees.
 
+The [v0.8.18 reference experiment](../../../research/synaphe-v0.8.18/HANDOFF.md) explores the ambiguous publication step with a single fenced provider. An independent SQLite ledger stages proposed row edits before PostgreSQL commits a receipt with the simulated effect. Recovery verifies the complete inventory before using the original answer. This experiment supplies evidence for the proposed recovery model without changing the engine or adapter boundaries.
+
 ## Evidence and governance
 
 Study [LangChain provider and agent boundaries](https://github.com/black-belt-badger/synaphe/issues/1) and [LangGraph execution](https://github.com/black-belt-badger/synaphe/issues/2). Translate observed traces into proposed EARS requirements. Use the [Quint model](https://github.com/black-belt-badger/synaphe/issues/3) to exercise crash schedules and export regression cases. A portable scenario can be run against TypeScript, a Java reference and Haskell.

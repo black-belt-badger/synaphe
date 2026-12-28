@@ -1,0 +1,198 @@
+PostgreSQL 17.12 (Debian 17.12-0+deb13u1) on x86_64-pc-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit
+SETTINGS on|on|128MB|1GB
+SEED 1 128
+SEED 2 128
+STAGED 0.778
+SHAPE mixed 128,128 514|235408|245238|9402035
+CASE active full 2034856 counters 257 257
+INITIAL [(1,257,941632),(2,257,941632),(3,15,59968),(4,17,66712)]
+RESIDENT Ready 2009944 [[(RunHead (Run 1) 257,941632),(RunHead (Run 2) 257,941632),(RunHead (Run 3) 15,59968),(RunHead (Run 4) 17,66712)]]
+WORK Ready copied 0
+RESIDENT FirstSlice 2018896 [[(RunHead (Run 1) 257,941632),(RunHead (Run 2) 257,941632),(RunHead (Run 3) 15,59968),(RunHead (Run 4) 21,75664)]]
+WORK FirstSlice copied 0
+RESIDENT AcceptedTurns 2028488 [[(RunHead (Run 1) 257,941632),(RunHead (Run 2) 257,941632),(RunHead (Run 3) 17,69560),(RunHead (Run 4) 21,75664)]]
+WORK AcceptedTurns copied 0
+RESIDENT ConfirmedFXAI 2028488 [[(RunHead (Run 1) 257,941632),(RunHead (Run 2) 257,941632),(RunHead (Run 3) 17,69560),(RunHead (Run 4) 21,75664)]]
+WORK ConfirmedFXAI copied 1
+Worker FX Purchased, one order, two booking calls, one charge of 110300 cents. AI Done, one publication, no resend. Recovered 41 intents.
+RESIDENT IntentsResolved 2028488 [[(RunHead (Run 1) 257,941632),(RunHead (Run 2) 257,941632),(RunHead (Run 3) 17,69560),(RunHead (Run 4) 21,75664)]]
+WORK IntentsResolved copied 1
+FINAL [(1,257,941632),(2,257,941632),(3,17,69560),(4,22,82032)]
+RESIDENT grown 2028488 [[(RunHead (Run 1) 257,941632),(RunHead (Run 2) 257,941632),(RunHead (Run 3) 17,69560),(RunHead (Run 4) 21,75664)]]
+PLACEMENT grown CachePlacement {residentHeads = [(RunHead (Run 1) 257,941632),(RunHead (Run 2) 257,941632),(RunHead (Run 3) 17,69560),(RunHead (Run 4) 21,75664)], omittedHeads = [], differentHeads = [(RunHead (Run 4) 22,RunHead (Run 4) 21)], residualBytes = 6360}
+COPIES grown [0,0,0,1,0,0,0,1,0,0,0,1] 3
+PREVIEW grown handle 2034855 process-in-use 0 CacheNeedsReplay 1
+CASE sample full 2034856 counters 257 257
+PREVIEW fit handle 2034856 process-in-use 0 CacheMatched 4 254357 2034856
+RESIDENT fit-alternate 2034856 [[(RunHead (Run 1) 257,941632),(RunHead (Run 2) 257,941632),(RunHead (Run 3) 17,69560),(RunHead (Run 4) 22,82032)]]
+PLACEMENT fit-alternate CachePlacement {residentHeads = [(RunHead (Run 1) 257,941632),(RunHead (Run 2) 257,941632),(RunHead (Run 3) 17,69560),(RunHead (Run 4) 22,82032)], omittedHeads = [], differentHeads = [], residualBytes = 0}
+COPIES fit-alternate [0,0,0,0,0,0,0,0,0,0,0,0] 0
+RESIDENT fit-reverse 2034856 [[(RunHead (Run 1) 257,941632),(RunHead (Run 2) 257,941632),(RunHead (Run 3) 17,69560),(RunHead (Run 4) 22,82032)]]
+PLACEMENT fit-reverse CachePlacement {residentHeads = [(RunHead (Run 1) 257,941632),(RunHead (Run 2) 257,941632),(RunHead (Run 3) 17,69560),(RunHead (Run 4) 22,82032)], omittedHeads = [], differentHeads = [], residualBytes = 0}
+COPIES fit-reverse [0,0,0,0,0,0,0,0,0,0,0,0] 0
+RESIDENT fit-grouped 2034856 [[(RunHead (Run 1) 257,941632),(RunHead (Run 2) 257,941632),(RunHead (Run 3) 17,69560),(RunHead (Run 4) 22,82032)]]
+PLACEMENT fit-grouped CachePlacement {residentHeads = [(RunHead (Run 1) 257,941632),(RunHead (Run 2) 257,941632),(RunHead (Run 3) 17,69560),(RunHead (Run 4) 22,82032)], omittedHeads = [], differentHeads = [], residualBytes = 0}
+COPIES fit-grouped [0,0,0,0,0,0,0,0,0,0,0,0] 0
+PREVIEW handle handle 2034855 process-in-use 0 CacheNeedsReplay 1
+RESIDENT handle-alternate 2029424 [[(RunHead (Run 1) 257,941632),(RunHead (Run 2) 256,936200),(RunHead (Run 3) 17,69560),(RunHead (Run 4) 22,82032)]]
+PLACEMENT handle-alternate CachePlacement {residentHeads = [(RunHead (Run 1) 257,941632),(RunHead (Run 2) 256,936200),(RunHead (Run 3) 17,69560),(RunHead (Run 4) 22,82032)], omittedHeads = [], differentHeads = [(RunHead (Run 2) 257,RunHead (Run 2) 256)], residualBytes = 5424}
+COPIES handle-alternate [0,0,1,0,0,0,1,0,0,0,1,0] 3
+RESIDENT handle-reverse 2029424 [[(RunHead (Run 1) 257,941632),(RunHead (Run 2) 256,936200),(RunHead (Run 3) 17,69560),(RunHead (Run 4) 22,82032)]]
+PLACEMENT handle-reverse CachePlacement {residentHeads = [(RunHead (Run 1) 257,941632),(RunHead (Run 2) 256,936200),(RunHead (Run 3) 17,69560),(RunHead (Run 4) 22,82032)], omittedHeads = [], differentHeads = [(RunHead (Run 2) 257,RunHead (Run 2) 256)], residualBytes = 5424}
+COPIES handle-reverse [1,0,0,0,1,0,0,0,1,0,0,0] 3
+RESIDENT handle-grouped 2029424 [[(RunHead (Run 1) 257,941632),(RunHead (Run 2) 256,936200),(RunHead (Run 3) 17,69560),(RunHead (Run 4) 22,82032)]]
+PLACEMENT handle-grouped CachePlacement {residentHeads = [(RunHead (Run 1) 257,941632),(RunHead (Run 2) 256,936200),(RunHead (Run 3) 17,69560),(RunHead (Run 4) 22,82032)], omittedHeads = [], differentHeads = [(RunHead (Run 2) 257,RunHead (Run 2) 256)], residualBytes = 5424}
+COPIES handle-grouped [0,0,0,0,0,0,1,1,1,0,0,0] 3
+PREVIEW process handle 2034856 process-in-use 0 CacheNeedsReplay 1
+RESIDENT process-alternate 2029424 [[(RunHead (Run 1) 257,941632),(RunHead (Run 2) 256,936200),(RunHead (Run 3) 17,69560),(RunHead (Run 4) 22,82032)]]
+PLACEMENT process-alternate CachePlacement {residentHeads = [(RunHead (Run 1) 257,941632),(RunHead (Run 2) 256,936200),(RunHead (Run 3) 17,69560),(RunHead (Run 4) 22,82032)], omittedHeads = [], differentHeads = [(RunHead (Run 2) 257,RunHead (Run 2) 256)], residualBytes = 5431}
+COPIES process-alternate [0,0,1,0,0,0,1,0,0,0,1,0] 3
+RESIDENT process-reverse 2029424 [[(RunHead (Run 1) 257,941632),(RunHead (Run 2) 256,936200),(RunHead (Run 3) 17,69560),(RunHead (Run 4) 22,82032)]]
+PLACEMENT process-reverse CachePlacement {residentHeads = [(RunHead (Run 1) 257,941632),(RunHead (Run 2) 256,936200),(RunHead (Run 3) 17,69560),(RunHead (Run 4) 22,82032)], omittedHeads = [], differentHeads = [(RunHead (Run 2) 257,RunHead (Run 2) 256)], residualBytes = 5431}
+COPIES process-reverse [1,0,0,0,1,0,0,0,1,0,0,0] 3
+RESIDENT process-grouped 2029424 [[(RunHead (Run 1) 257,941632),(RunHead (Run 2) 256,936200),(RunHead (Run 3) 17,69560),(RunHead (Run 4) 22,82032)]]
+PLACEMENT process-grouped CachePlacement {residentHeads = [(RunHead (Run 1) 257,941632),(RunHead (Run 2) 256,936200),(RunHead (Run 3) 17,69560),(RunHead (Run 4) 22,82032)], omittedHeads = [], differentHeads = [(RunHead (Run 2) 257,RunHead (Run 2) 256)], residualBytes = 5431}
+COPIES process-grouped [0,0,0,0,0,0,1,1,1,0,0,0] 3
+RESIDENT routed 2029424 [[(RunHead (Run 1) 257,941632),(RunHead (Run 3) 17,69560),(RunHead (Run 4) 22,82032)],[(RunHead (Run 2) 256,936200)]]
+PLACEMENT routed CachePlacement {residentHeads = [(RunHead (Run 1) 257,941632),(RunHead (Run 3) 17,69560),(RunHead (Run 4) 22,82032)], omittedHeads = [RunHead (Run 2) 257], differentHeads = [], residualBytes = 0}
+COPIES routed [0,0,1,0,0,0,1,0,0,0,1,0] 3
+PREVIEW before-other-user handle 2034856 process-in-use 0 CacheMatched 4 254357 2034856
+PREVIEW while-other-user handle 2034856 process-in-use 2034856 CacheMatched 0 0 0
+RESIDENT two-handles 2034856 [[(RunHead (Run 1) 257,941632),(RunHead (Run 2) 257,941632),(RunHead (Run 3) 17,69560),(RunHead (Run 4) 22,82032)],[]]
+PREVIEW after-other-user handle 2034856 process-in-use 0 CacheMatched 4 254357 2034856
+RESIDENT late-room 0 [[]]
+PLACEMENT late-room CachePlacement {residentHeads = [], omittedHeads = [RunHead (Run 1) 257,RunHead (Run 2) 257,RunHead (Run 3) 17,RunHead (Run 4) 22], differentHeads = [], residualBytes = 2034856}
+COPIES late-room [257,17,257,22,0,0,0,0,0,0,0,0] 553
+PASS identical placements and copies after immediate PostgreSQL restart, unchanged receipt histories, same terminal, no pending work
+PostgreSQL 17.12 (Debian 17.12-0+deb13u1) on x86_64-pc-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit
+SETTINGS on|on|128MB|1GB
+SEED 1 128
+SEED 2 64
+STAGED 0.566
+SHAPE mixed 128,64 386|176537|183879|9254579
+CASE active full 1563888 counters 257 129
+INITIAL [(1,257,941632),(2,129,470664),(3,15,59968),(4,17,66712)]
+RESIDENT Ready 1538976 [[(RunHead (Run 1) 257,941632),(RunHead (Run 2) 129,470664),(RunHead (Run 3) 15,59968),(RunHead (Run 4) 17,66712)]]
+WORK Ready copied 0
+RESIDENT FirstSlice 1547928 [[(RunHead (Run 1) 257,941632),(RunHead (Run 2) 129,470664),(RunHead (Run 3) 15,59968),(RunHead (Run 4) 21,75664)]]
+WORK FirstSlice copied 0
+RESIDENT AcceptedTurns 1557520 [[(RunHead (Run 1) 257,941632),(RunHead (Run 2) 129,470664),(RunHead (Run 3) 17,69560),(RunHead (Run 4) 21,75664)]]
+WORK AcceptedTurns copied 0
+RESIDENT ConfirmedFXAI 1557520 [[(RunHead (Run 1) 257,941632),(RunHead (Run 2) 129,470664),(RunHead (Run 3) 17,69560),(RunHead (Run 4) 21,75664)]]
+WORK ConfirmedFXAI copied 1
+Worker FX Purchased, one order, two booking calls, one charge of 110300 cents. AI Done, one publication, no resend. Recovered 41 intents.
+RESIDENT IntentsResolved 1557520 [[(RunHead (Run 1) 257,941632),(RunHead (Run 2) 129,470664),(RunHead (Run 3) 17,69560),(RunHead (Run 4) 21,75664)]]
+WORK IntentsResolved copied 1
+FINAL [(1,257,941632),(2,129,470664),(3,17,69560),(4,22,82032)]
+RESIDENT grown 1557520 [[(RunHead (Run 1) 257,941632),(RunHead (Run 2) 129,470664),(RunHead (Run 3) 17,69560),(RunHead (Run 4) 21,75664)]]
+PLACEMENT grown CachePlacement {residentHeads = [(RunHead (Run 1) 257,941632),(RunHead (Run 2) 129,470664),(RunHead (Run 3) 17,69560),(RunHead (Run 4) 21,75664)], omittedHeads = [], differentHeads = [(RunHead (Run 4) 22,RunHead (Run 4) 21)], residualBytes = 6360}
+COPIES grown [0,0,0,1,0,0,0,1,0,0,0,1] 3
+PREVIEW grown handle 1563887 process-in-use 0 CacheNeedsReplay 1
+CASE sample full 1563888 counters 257 129
+PREVIEW fit handle 1563888 process-in-use 0 CacheMatched 4 195486 1563888
+RESIDENT fit-alternate 1563888 [[(RunHead (Run 1) 257,941632),(RunHead (Run 2) 129,470664),(RunHead (Run 3) 17,69560),(RunHead (Run 4) 22,82032)]]
+PLACEMENT fit-alternate CachePlacement {residentHeads = [(RunHead (Run 1) 257,941632),(RunHead (Run 2) 129,470664),(RunHead (Run 3) 17,69560),(RunHead (Run 4) 22,82032)], omittedHeads = [], differentHeads = [], residualBytes = 0}
+COPIES fit-alternate [0,0,0,0,0,0,0,0,0,0,0,0] 0
+RESIDENT fit-reverse 1563888 [[(RunHead (Run 1) 257,941632),(RunHead (Run 2) 129,470664),(RunHead (Run 3) 17,69560),(RunHead (Run 4) 22,82032)]]
+PLACEMENT fit-reverse CachePlacement {residentHeads = [(RunHead (Run 1) 257,941632),(RunHead (Run 2) 129,470664),(RunHead (Run 3) 17,69560),(RunHead (Run 4) 22,82032)], omittedHeads = [], differentHeads = [], residualBytes = 0}
+COPIES fit-reverse [0,0,0,0,0,0,0,0,0,0,0,0] 0
+RESIDENT fit-grouped 1563888 [[(RunHead (Run 1) 257,941632),(RunHead (Run 2) 129,470664),(RunHead (Run 3) 17,69560),(RunHead (Run 4) 22,82032)]]
+PLACEMENT fit-grouped CachePlacement {residentHeads = [(RunHead (Run 1) 257,941632),(RunHead (Run 2) 129,470664),(RunHead (Run 3) 17,69560),(RunHead (Run 4) 22,82032)], omittedHeads = [], differentHeads = [], residualBytes = 0}
+COPIES fit-grouped [0,0,0,0,0,0,0,0,0,0,0,0] 0
+PREVIEW handle handle 1563887 process-in-use 0 CacheNeedsReplay 1
+RESIDENT handle-alternate 1558520 [[(RunHead (Run 1) 257,941632),(RunHead (Run 2) 128,465296),(RunHead (Run 3) 17,69560),(RunHead (Run 4) 22,82032)]]
+PLACEMENT handle-alternate CachePlacement {residentHeads = [(RunHead (Run 1) 257,941632),(RunHead (Run 2) 128,465296),(RunHead (Run 3) 17,69560),(RunHead (Run 4) 22,82032)], omittedHeads = [], differentHeads = [(RunHead (Run 2) 129,RunHead (Run 2) 128)], residualBytes = 5360}
+COPIES handle-alternate [0,0,1,0,0,0,1,0,0,0,1,0] 3
+RESIDENT handle-reverse 1558520 [[(RunHead (Run 1) 257,941632),(RunHead (Run 2) 128,465296),(RunHead (Run 3) 17,69560),(RunHead (Run 4) 22,82032)]]
+PLACEMENT handle-reverse CachePlacement {residentHeads = [(RunHead (Run 1) 257,941632),(RunHead (Run 2) 128,465296),(RunHead (Run 3) 17,69560),(RunHead (Run 4) 22,82032)], omittedHeads = [], differentHeads = [(RunHead (Run 2) 129,RunHead (Run 2) 128)], residualBytes = 5360}
+COPIES handle-reverse [1,0,0,0,1,0,0,0,1,0,0,0] 3
+RESIDENT handle-grouped 1558520 [[(RunHead (Run 1) 257,941632),(RunHead (Run 2) 128,465296),(RunHead (Run 3) 17,69560),(RunHead (Run 4) 22,82032)]]
+PLACEMENT handle-grouped CachePlacement {residentHeads = [(RunHead (Run 1) 257,941632),(RunHead (Run 2) 128,465296),(RunHead (Run 3) 17,69560),(RunHead (Run 4) 22,82032)], omittedHeads = [], differentHeads = [(RunHead (Run 2) 129,RunHead (Run 2) 128)], residualBytes = 5360}
+COPIES handle-grouped [0,0,0,0,0,0,1,1,1,0,0,0] 3
+PREVIEW process handle 1563888 process-in-use 0 CacheNeedsReplay 1
+RESIDENT process-alternate 1558520 [[(RunHead (Run 1) 257,941632),(RunHead (Run 2) 128,465296),(RunHead (Run 3) 17,69560),(RunHead (Run 4) 22,82032)]]
+PLACEMENT process-alternate CachePlacement {residentHeads = [(RunHead (Run 1) 257,941632),(RunHead (Run 2) 128,465296),(RunHead (Run 3) 17,69560),(RunHead (Run 4) 22,82032)], omittedHeads = [], differentHeads = [(RunHead (Run 2) 129,RunHead (Run 2) 128)], residualBytes = 5367}
+COPIES process-alternate [0,0,1,0,0,0,1,0,0,0,1,0] 3
+RESIDENT process-reverse 1558520 [[(RunHead (Run 1) 257,941632),(RunHead (Run 2) 128,465296),(RunHead (Run 3) 17,69560),(RunHead (Run 4) 22,82032)]]
+PLACEMENT process-reverse CachePlacement {residentHeads = [(RunHead (Run 1) 257,941632),(RunHead (Run 2) 128,465296),(RunHead (Run 3) 17,69560),(RunHead (Run 4) 22,82032)], omittedHeads = [], differentHeads = [(RunHead (Run 2) 129,RunHead (Run 2) 128)], residualBytes = 5367}
+COPIES process-reverse [1,0,0,0,1,0,0,0,1,0,0,0] 3
+RESIDENT process-grouped 1558520 [[(RunHead (Run 1) 257,941632),(RunHead (Run 2) 128,465296),(RunHead (Run 3) 17,69560),(RunHead (Run 4) 22,82032)]]
+PLACEMENT process-grouped CachePlacement {residentHeads = [(RunHead (Run 1) 257,941632),(RunHead (Run 2) 128,465296),(RunHead (Run 3) 17,69560),(RunHead (Run 4) 22,82032)], omittedHeads = [], differentHeads = [(RunHead (Run 2) 129,RunHead (Run 2) 128)], residualBytes = 5367}
+COPIES process-grouped [0,0,0,0,0,0,1,1,1,0,0,0] 3
+RESIDENT routed 1558520 [[(RunHead (Run 1) 257,941632),(RunHead (Run 3) 17,69560),(RunHead (Run 4) 22,82032)],[(RunHead (Run 2) 128,465296)]]
+PLACEMENT routed CachePlacement {residentHeads = [(RunHead (Run 1) 257,941632),(RunHead (Run 3) 17,69560),(RunHead (Run 4) 22,82032)], omittedHeads = [RunHead (Run 2) 129], differentHeads = [], residualBytes = 0}
+COPIES routed [0,0,1,0,0,0,1,0,0,0,1,0] 3
+PREVIEW before-other-user handle 1563888 process-in-use 0 CacheMatched 4 195486 1563888
+PREVIEW while-other-user handle 1563888 process-in-use 1563888 CacheMatched 0 0 0
+RESIDENT two-handles 1563888 [[(RunHead (Run 1) 257,941632),(RunHead (Run 2) 129,470664),(RunHead (Run 3) 17,69560),(RunHead (Run 4) 22,82032)],[]]
+PREVIEW after-other-user handle 1563888 process-in-use 0 CacheMatched 4 195486 1563888
+RESIDENT late-room 0 [[]]
+PLACEMENT late-room CachePlacement {residentHeads = [], omittedHeads = [RunHead (Run 1) 257,RunHead (Run 2) 129,RunHead (Run 3) 17,RunHead (Run 4) 22], differentHeads = [], residualBytes = 1563888}
+COPIES late-room [257,17,129,22,0,0,0,0,0,0,0,0] 425
+PASS identical placements and copies after immediate PostgreSQL restart, unchanged receipt histories, same terminal, no pending work
+PostgreSQL 17.12 (Debian 17.12-0+deb13u1) on x86_64-pc-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit
+SETTINGS on|on|128MB|1GB
+SEED 1 128
+SEED 2 32
+STAGED 0.319
+SHAPE mixed 128,32 322|147257|153383|9197235
+CASE active full 1329648 counters 257 65
+INITIAL [(1,257,941632),(2,65,236424),(3,15,59968),(4,17,66712)]
+RESIDENT Ready 1304736 [[(RunHead (Run 1) 257,941632),(RunHead (Run 2) 65,236424),(RunHead (Run 3) 15,59968),(RunHead (Run 4) 17,66712)]]
+WORK Ready copied 0
+RESIDENT FirstSlice 1313688 [[(RunHead (Run 1) 257,941632),(RunHead (Run 2) 65,236424),(RunHead (Run 3) 15,59968),(RunHead (Run 4) 21,75664)]]
+WORK FirstSlice copied 0
+RESIDENT AcceptedTurns 1323280 [[(RunHead (Run 1) 257,941632),(RunHead (Run 2) 65,236424),(RunHead (Run 3) 17,69560),(RunHead (Run 4) 21,75664)]]
+WORK AcceptedTurns copied 0
+RESIDENT ConfirmedFXAI 1323280 [[(RunHead (Run 1) 257,941632),(RunHead (Run 2) 65,236424),(RunHead (Run 3) 17,69560),(RunHead (Run 4) 21,75664)]]
+WORK ConfirmedFXAI copied 1
+Worker FX Purchased, one order, two booking calls, one charge of 110300 cents. AI Done, one publication, no resend. Recovered 41 intents.
+RESIDENT IntentsResolved 1323280 [[(RunHead (Run 1) 257,941632),(RunHead (Run 2) 65,236424),(RunHead (Run 3) 17,69560),(RunHead (Run 4) 21,75664)]]
+WORK IntentsResolved copied 1
+FINAL [(1,257,941632),(2,65,236424),(3,17,69560),(4,22,82032)]
+RESIDENT grown 1323280 [[(RunHead (Run 1) 257,941632),(RunHead (Run 2) 65,236424),(RunHead (Run 3) 17,69560),(RunHead (Run 4) 21,75664)]]
+PLACEMENT grown CachePlacement {residentHeads = [(RunHead (Run 1) 257,941632),(RunHead (Run 2) 65,236424),(RunHead (Run 3) 17,69560),(RunHead (Run 4) 21,75664)], omittedHeads = [], differentHeads = [(RunHead (Run 4) 22,RunHead (Run 4) 21)], residualBytes = 6360}
+COPIES grown [0,0,0,1,0,0,0,1,0,0,0,1] 3
+PREVIEW grown handle 1329647 process-in-use 0 CacheNeedsReplay 1
+CASE sample full 1329648 counters 257 65
+PREVIEW fit handle 1329648 process-in-use 0 CacheMatched 4 166206 1329648
+RESIDENT fit-alternate 1329648 [[(RunHead (Run 1) 257,941632),(RunHead (Run 2) 65,236424),(RunHead (Run 3) 17,69560),(RunHead (Run 4) 22,82032)]]
+PLACEMENT fit-alternate CachePlacement {residentHeads = [(RunHead (Run 1) 257,941632),(RunHead (Run 2) 65,236424),(RunHead (Run 3) 17,69560),(RunHead (Run 4) 22,82032)], omittedHeads = [], differentHeads = [], residualBytes = 0}
+COPIES fit-alternate [0,0,0,0,0,0,0,0,0,0,0,0] 0
+RESIDENT fit-reverse 1329648 [[(RunHead (Run 1) 257,941632),(RunHead (Run 2) 65,236424),(RunHead (Run 3) 17,69560),(RunHead (Run 4) 22,82032)]]
+PLACEMENT fit-reverse CachePlacement {residentHeads = [(RunHead (Run 1) 257,941632),(RunHead (Run 2) 65,236424),(RunHead (Run 3) 17,69560),(RunHead (Run 4) 22,82032)], omittedHeads = [], differentHeads = [], residualBytes = 0}
+COPIES fit-reverse [0,0,0,0,0,0,0,0,0,0,0,0] 0
+RESIDENT fit-grouped 1329648 [[(RunHead (Run 1) 257,941632),(RunHead (Run 2) 65,236424),(RunHead (Run 3) 17,69560),(RunHead (Run 4) 22,82032)]]
+PLACEMENT fit-grouped CachePlacement {residentHeads = [(RunHead (Run 1) 257,941632),(RunHead (Run 2) 65,236424),(RunHead (Run 3) 17,69560),(RunHead (Run 4) 22,82032)], omittedHeads = [], differentHeads = [], residualBytes = 0}
+COPIES fit-grouped [0,0,0,0,0,0,0,0,0,0,0,0] 0
+PREVIEW handle handle 1329647 process-in-use 0 CacheNeedsReplay 1
+RESIDENT handle-alternate 1324216 [[(RunHead (Run 1) 256,936200),(RunHead (Run 2) 65,236424),(RunHead (Run 3) 17,69560),(RunHead (Run 4) 22,82032)]]
+PLACEMENT handle-alternate CachePlacement {residentHeads = [(RunHead (Run 1) 256,936200),(RunHead (Run 2) 65,236424),(RunHead (Run 3) 17,69560),(RunHead (Run 4) 22,82032)], omittedHeads = [], differentHeads = [(RunHead (Run 1) 257,RunHead (Run 1) 256)], residualBytes = 5424}
+COPIES handle-alternate [1,0,0,0,1,0,0,0,1,0,0,0] 3
+RESIDENT handle-reverse 1324216 [[(RunHead (Run 1) 256,936200),(RunHead (Run 2) 65,236424),(RunHead (Run 3) 17,69560),(RunHead (Run 4) 22,82032)]]
+PLACEMENT handle-reverse CachePlacement {residentHeads = [(RunHead (Run 1) 256,936200),(RunHead (Run 2) 65,236424),(RunHead (Run 3) 17,69560),(RunHead (Run 4) 22,82032)], omittedHeads = [], differentHeads = [(RunHead (Run 1) 257,RunHead (Run 1) 256)], residualBytes = 5424}
+COPIES handle-reverse [0,0,1,0,0,0,1,0,0,0,1,0] 3
+RESIDENT handle-grouped 1324216 [[(RunHead (Run 1) 256,936200),(RunHead (Run 2) 65,236424),(RunHead (Run 3) 17,69560),(RunHead (Run 4) 22,82032)]]
+PLACEMENT handle-grouped CachePlacement {residentHeads = [(RunHead (Run 1) 256,936200),(RunHead (Run 2) 65,236424),(RunHead (Run 3) 17,69560),(RunHead (Run 4) 22,82032)], omittedHeads = [], differentHeads = [(RunHead (Run 1) 257,RunHead (Run 1) 256)], residualBytes = 5424}
+COPIES handle-grouped [1,1,1,0,0,0,0,0,0,0,0,0] 3
+PREVIEW process handle 1329648 process-in-use 0 CacheNeedsReplay 1
+RESIDENT process-alternate 1324216 [[(RunHead (Run 1) 256,936200),(RunHead (Run 2) 65,236424),(RunHead (Run 3) 17,69560),(RunHead (Run 4) 22,82032)]]
+PLACEMENT process-alternate CachePlacement {residentHeads = [(RunHead (Run 1) 256,936200),(RunHead (Run 2) 65,236424),(RunHead (Run 3) 17,69560),(RunHead (Run 4) 22,82032)], omittedHeads = [], differentHeads = [(RunHead (Run 1) 257,RunHead (Run 1) 256)], residualBytes = 5431}
+COPIES process-alternate [1,0,0,0,1,0,0,0,1,0,0,0] 3
+RESIDENT process-reverse 1324216 [[(RunHead (Run 1) 256,936200),(RunHead (Run 2) 65,236424),(RunHead (Run 3) 17,69560),(RunHead (Run 4) 22,82032)]]
+PLACEMENT process-reverse CachePlacement {residentHeads = [(RunHead (Run 1) 256,936200),(RunHead (Run 2) 65,236424),(RunHead (Run 3) 17,69560),(RunHead (Run 4) 22,82032)], omittedHeads = [], differentHeads = [(RunHead (Run 1) 257,RunHead (Run 1) 256)], residualBytes = 5431}
+COPIES process-reverse [0,0,1,0,0,0,1,0,0,0,1,0] 3
+RESIDENT process-grouped 1324216 [[(RunHead (Run 1) 256,936200),(RunHead (Run 2) 65,236424),(RunHead (Run 3) 17,69560),(RunHead (Run 4) 22,82032)]]
+PLACEMENT process-grouped CachePlacement {residentHeads = [(RunHead (Run 1) 256,936200),(RunHead (Run 2) 65,236424),(RunHead (Run 3) 17,69560),(RunHead (Run 4) 22,82032)], omittedHeads = [], differentHeads = [(RunHead (Run 1) 257,RunHead (Run 1) 256)], residualBytes = 5431}
+COPIES process-grouped [1,1,1,0,0,0,0,0,0,0,0,0] 3
+RESIDENT routed 1324280 [[(RunHead (Run 1) 257,941632),(RunHead (Run 3) 17,69560),(RunHead (Run 4) 22,82032)],[(RunHead (Run 2) 64,231056)]]
+PLACEMENT routed CachePlacement {residentHeads = [(RunHead (Run 1) 257,941632),(RunHead (Run 3) 17,69560),(RunHead (Run 4) 22,82032)], omittedHeads = [RunHead (Run 2) 65], differentHeads = [], residualBytes = 0}
+COPIES routed [0,0,1,0,0,0,1,0,0,0,1,0] 3
+PREVIEW before-other-user handle 1329648 process-in-use 0 CacheMatched 4 166206 1329648
+PREVIEW while-other-user handle 1329648 process-in-use 1329648 CacheMatched 0 0 0
+RESIDENT two-handles 1329648 [[(RunHead (Run 1) 257,941632),(RunHead (Run 2) 65,236424),(RunHead (Run 3) 17,69560),(RunHead (Run 4) 22,82032)],[]]
+PREVIEW after-other-user handle 1329648 process-in-use 0 CacheMatched 4 166206 1329648
+RESIDENT late-room 0 [[]]
+PLACEMENT late-room CachePlacement {residentHeads = [], omittedHeads = [RunHead (Run 1) 257,RunHead (Run 2) 65,RunHead (Run 3) 17,RunHead (Run 4) 22], differentHeads = [], residualBytes = 1329648}
+COPIES late-room [257,17,65,22,0,0,0,0,0,0,0,0] 361
+PASS identical placements and copies after immediate PostgreSQL restart, unchanged receipt histories, same terminal, no pending work

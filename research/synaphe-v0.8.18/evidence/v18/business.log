@@ -1,0 +1,77 @@
+SUITE activated
+PostgreSQL 17.12 (Debian 17.12-0+deb13u1) on x86_64-pc-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit
+SETTINGS on|on|128MB|1GB
+PINNED PrefixAgrees 1 3 0 CacheMatched 1 1044 8352
+PASS unchanged receipts, old pin stale, fresh Begin fenced with no receipt
+PASS prior activation exposure in isolated old copy only
+REJECT mixed Corrupt
+REJECT old Fenced
+PASS grant interval and externally required target after restart
+PostgreSQL 17.12 (Debian 17.12-0+deb13u1) on x86_64-pc-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit
+SETTINGS on|on|128MB|1GB
+PINNED PrefixAgrees 2 34 0 CacheMatched 2 15835 126680
+Worker FX Purchased, one order, two booking calls, one charge of 110300 cents. AI Done, one publication, no resend. Recovered 41 intents.
+PINNED PrefixAgrees 2 34 7 CacheMatched 2 18949 151592
+PASS pinned FX and AI 2 occupied lanes, one activation, unchanged after restart
+PostgreSQL 17.12 (Debian 17.12-0+deb13u1) on x86_64-pc-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit
+SETTINGS on|on|128MB|1GB
+PINNED PrefixAgrees 2 34 0 CacheMatched 2 15835 126680
+Worker FX Purchased, one order, two booking calls, one charge of 110300 cents. AI Done, one publication, no resend. Recovered 41 intents.
+PINNED PrefixAgrees 2 34 7 CacheMatched 2 18949 151592
+PASS pinned FX and AI 4 occupied lanes, one activation, unchanged after restart
+PostgreSQL 17.12 (Debian 17.12-0+deb13u1) on x86_64-pc-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit
+SETTINGS on|on|128MB|1GB
+PINNED PrefixAgrees 2 34 0 CacheMatched 2 15835 126680
+Worker FX Purchased, one order, two booking calls, one charge of 110300 cents. AI Done, one publication, no resend. Recovered 41 intents.
+PINNED PrefixAgrees 2 34 7 CacheMatched 2 18949 151592
+PASS pinned FX and AI 8 occupied lanes, one activation, unchanged after restart
+SUITE deadline
+PostgreSQL 17.12 (Debian 17.12-0+deb13u1) on x86_64-pc-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit
+SETTINGS on|on|128MB|1GB
+MATCH deadline 4 suffix 0 CacheMatched 1 4144 33152
+AI floor 6, mail 4 wins, grant 4..9, NoRepeat preserved.
+MATCH deadline 4 suffix 2 CacheMatched 1 6073 48584
+MATCH deadline 4 suffix 2 CacheMatched 1 6073 48584
+PASS independent AI approval at 4 and two WAL restarts
+PostgreSQL 17.12 (Debian 17.12-0+deb13u1) on x86_64-pc-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit
+SETTINGS on|on|128MB|1GB
+MATCH deadline 5 suffix 0 CacheMatched 1 4144 33152
+AI floor 6, mail 5 ties, timer wins, approval expires.
+MATCH deadline 5 suffix 1 CacheMatched 1 4837 38696
+MATCH deadline 5 suffix 1 CacheMatched 1 4837 38696
+PASS independent AI approval at 5 and two WAL restarts
+SUITE mixed
+PostgreSQL 17.12 (Debian 17.12-0+deb13u1) on x86_64-pc-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit
+SETTINGS on|on|128MB|1GB
+SEED 1 10000
+SEED 2 10000
+STAGED 11.569
+PostgreSQL 17.12 (Debian 17.12-0+deb13u1) on x86_64-pc-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit
+SETTINGS on|on|128MB|1GB
+SHAPE mixed 10000,10000 40002|18716364|19551954|54400691
+BUSINESS IDs [Run 34,Run 35]
+WORK exercise Ready ns 9142811651 copied 0
+WORK exercise FirstSlice ns 9178374869 copied 0
+WORK exercise AcceptedTurns ns 9217081603 copied 0
+WORK exercise ConfirmedFXAI ns 9224020480 copied 0
+Worker FX Purchased, one order, two booking calls, one charge of 110300 cents. AI Done, one publication, no resend. Recovered 41 intents.
+MATCH mixed 4 40036 7, previous lifetime refused CacheMatched 4 18735313 149882504
+PASS mixed exercise 40043|4|2|40041|1
+MATCH mixed 4 40036 7, previous lifetime refused CacheMatched 4 18735313 149882504
+PASS pinned mixed restart, two 10000-turn counters unchanged and no pending work
+PASS mixed restart 40043|4|2|40041|1
+PostgreSQL 17.12 (Debian 17.12-0+deb13u1) on x86_64-pc-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit
+SETTINGS on|on|128MB|1GB
+SHAPE mixed 10000,10000 40002|18716364|19551954|54400691
+BUSINESS IDs [Run 34,Run 35]
+WORK hints Ready ns 7581965268 copied 0
+WORK hints FirstSlice ns 7617102250 copied 0
+WORK hints AcceptedTurns ns 7666003616 copied 0
+WORK hints ConfirmedFXAI ns 7680757644 copied 0
+Worker FX Purchased, one order, two booking calls, one charge of 110300 cents. AI Done, one publication, no resend. Recovered 41 intents.
+MATCH mixed 4 40036 7, previous lifetime refused CacheMatched 4 18735313 149882504
+PASS mixed hints 40043|4|2|40041|1
+MATCH mixed 4 40036 7, previous lifetime refused CacheMatched 4 18735313 149882504
+PASS pinned mixed restart, two 10000-turn counters unchanged and no pending work
+PASS mixed restart 40043|4|2|40041|1
+PASS all business controls

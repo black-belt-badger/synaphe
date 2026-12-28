@@ -1,0 +1,192 @@
+CASE 8 normal handle
+PostgreSQL 17.12 (Debian 17.12-0+deb13u1) on x86_64-pc-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit
+fsync on synchronous_commit on
+PostgreSQL 17.12 (Debian 17.12-0+deb13u1) on x86_64-pc-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit
+fsync on synchronous_commit on
+PASS coupled normal 8 handle 2 FX cents 110300 bookings 2 order 1 AI dispatch 1 publications 1 finish RecordedOutcome intents 41 copied 32 counter cap 496024
+PASS pending finish, retired 7 promoted current seal, original proofs, no resend
+PASS ordered 41 business receipts plus both counters after restart
+CASE 8 normal process
+PostgreSQL 17.12 (Debian 17.12-0+deb13u1) on x86_64-pc-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit
+fsync on synchronous_commit on
+PostgreSQL 17.12 (Debian 17.12-0+deb13u1) on x86_64-pc-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit
+fsync on synchronous_commit on
+PASS coupled normal 8 process 2 FX cents 110300 bookings 2 order 1 AI dispatch 1 publications 1 finish RecordedOutcome intents 41 copied 32 counter cap 496024
+PASS pending finish, retired 7 promoted current seal, original proofs, no resend
+PASS ordered 41 business receipts plus both counters after restart
+CASE 8 release handle
+PostgreSQL 17.12 (Debian 17.12-0+deb13u1) on x86_64-pc-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit
+fsync on synchronous_commit on
+PostgreSQL 17.12 (Debian 17.12-0+deb13u1) on x86_64-pc-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit
+fsync on synchronous_commit on
+PASS coupled release 8 handle 2 FX cents 0 bookings 2 order 1 AI dispatch 1 publications 1 finish RecordedOutcome intents 41 copied 32 counter cap 496024
+PASS pending finish, retired 8 promoted current seal, original proofs, no resend
+PASS ordered 41 business receipts plus both counters after restart
+CASE 8 release process
+PostgreSQL 17.12 (Debian 17.12-0+deb13u1) on x86_64-pc-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit
+fsync on synchronous_commit on
+PostgreSQL 17.12 (Debian 17.12-0+deb13u1) on x86_64-pc-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit
+fsync on synchronous_commit on
+PASS coupled release 8 process 2 FX cents 0 bookings 2 order 1 AI dispatch 1 publications 1 finish RecordedOutcome intents 41 copied 32 counter cap 496024
+PASS pending finish, retired 8 promoted current seal, original proofs, no resend
+PASS ordered 41 business receipts plus both counters after restart
+CASE 8 refuse handle
+PostgreSQL 17.12 (Debian 17.12-0+deb13u1) on x86_64-pc-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit
+fsync on synchronous_commit on
+PostgreSQL 17.12 (Debian 17.12-0+deb13u1) on x86_64-pc-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit
+fsync on synchronous_commit on
+PASS coupled refuse 8 handle 2 FX cents 110300 bookings 2 order 1 AI dispatch 1 publications 0 finish RecordedOutcome intents 41 copied 32 counter cap 496024
+PASS pending finish, retired 7 promoted current seal, original proofs, no resend
+PASS ordered 41 business receipts plus both counters after restart
+CASE 8 refuse process
+PostgreSQL 17.12 (Debian 17.12-0+deb13u1) on x86_64-pc-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit
+fsync on synchronous_commit on
+PostgreSQL 17.12 (Debian 17.12-0+deb13u1) on x86_64-pc-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit
+fsync on synchronous_commit on
+PASS coupled refuse 8 process 2 FX cents 110300 bookings 2 order 1 AI dispatch 1 publications 0 finish RecordedOutcome intents 41 copied 32 counter cap 496024
+PASS pending finish, retired 7 promoted current seal, original proofs, no resend
+PASS ordered 41 business receipts plus both counters after restart
+CASE 8 both handle
+PostgreSQL 17.12 (Debian 17.12-0+deb13u1) on x86_64-pc-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit
+fsync on synchronous_commit on
+PostgreSQL 17.12 (Debian 17.12-0+deb13u1) on x86_64-pc-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit
+fsync on synchronous_commit on
+PASS coupled both 8 handle 2 FX cents 0 bookings 2 order 1 AI dispatch 1 publications 0 finish RecordedOutcome intents 41 copied 32 counter cap 496024
+PASS pending finish, retired 8 promoted current seal, original proofs, no resend
+PASS ordered 41 business receipts plus both counters after restart
+CASE 8 both process
+PostgreSQL 17.12 (Debian 17.12-0+deb13u1) on x86_64-pc-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit
+fsync on synchronous_commit on
+PostgreSQL 17.12 (Debian 17.12-0+deb13u1) on x86_64-pc-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit
+fsync on synchronous_commit on
+PASS coupled both 8 process 2 FX cents 0 bookings 2 order 1 AI dispatch 1 publications 0 finish RecordedOutcome intents 41 copied 32 counter cap 496024
+PASS pending finish, retired 8 promoted current seal, original proofs, no resend
+PASS ordered 41 business receipts plus both counters after restart
+CASE 9 normal handle
+PostgreSQL 17.12 (Debian 17.12-0+deb13u1) on x86_64-pc-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit
+fsync on synchronous_commit on
+PostgreSQL 17.12 (Debian 17.12-0+deb13u1) on x86_64-pc-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit
+fsync on synchronous_commit on
+PASS coupled normal 9 handle 4 FX cents 110300 bookings 2 order 1 AI dispatch 1 publications 1 finish RecordedOutcome intents 42 copied 32 counter cap 496024
+PASS pending finish, retired 7 promoted current seal, original proofs, no resend
+PASS ordered 42 business receipts plus both counters after restart
+CASE 9 normal process
+PostgreSQL 17.12 (Debian 17.12-0+deb13u1) on x86_64-pc-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit
+fsync on synchronous_commit on
+PostgreSQL 17.12 (Debian 17.12-0+deb13u1) on x86_64-pc-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit
+fsync on synchronous_commit on
+PASS coupled normal 9 process 4 FX cents 110300 bookings 2 order 1 AI dispatch 1 publications 1 finish RecordedOutcome intents 42 copied 32 counter cap 496024
+PASS pending finish, retired 7 promoted current seal, original proofs, no resend
+PASS ordered 42 business receipts plus both counters after restart
+CASE 9 release handle
+PostgreSQL 17.12 (Debian 17.12-0+deb13u1) on x86_64-pc-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit
+fsync on synchronous_commit on
+PostgreSQL 17.12 (Debian 17.12-0+deb13u1) on x86_64-pc-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit
+fsync on synchronous_commit on
+PASS coupled release 9 handle 4 FX cents 0 bookings 2 order 1 AI dispatch 1 publications 1 finish RecordedOutcome intents 42 copied 32 counter cap 496024
+PASS pending finish, retired 8 promoted current seal, original proofs, no resend
+PASS ordered 42 business receipts plus both counters after restart
+CASE 9 release process
+PostgreSQL 17.12 (Debian 17.12-0+deb13u1) on x86_64-pc-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit
+fsync on synchronous_commit on
+PostgreSQL 17.12 (Debian 17.12-0+deb13u1) on x86_64-pc-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit
+fsync on synchronous_commit on
+PASS coupled release 9 process 4 FX cents 0 bookings 2 order 1 AI dispatch 1 publications 1 finish RecordedOutcome intents 42 copied 32 counter cap 496024
+PASS pending finish, retired 8 promoted current seal, original proofs, no resend
+PASS ordered 42 business receipts plus both counters after restart
+CASE 9 refuse handle
+PostgreSQL 17.12 (Debian 17.12-0+deb13u1) on x86_64-pc-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit
+fsync on synchronous_commit on
+PostgreSQL 17.12 (Debian 17.12-0+deb13u1) on x86_64-pc-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit
+fsync on synchronous_commit on
+PASS coupled refuse 9 handle 4 FX cents 110300 bookings 2 order 1 AI dispatch 1 publications 0 finish RecordedOutcome intents 42 copied 32 counter cap 496024
+PASS pending finish, retired 7 promoted current seal, original proofs, no resend
+PASS ordered 42 business receipts plus both counters after restart
+CASE 9 refuse process
+PostgreSQL 17.12 (Debian 17.12-0+deb13u1) on x86_64-pc-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit
+fsync on synchronous_commit on
+PostgreSQL 17.12 (Debian 17.12-0+deb13u1) on x86_64-pc-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit
+fsync on synchronous_commit on
+PASS coupled refuse 9 process 4 FX cents 110300 bookings 2 order 1 AI dispatch 1 publications 0 finish RecordedOutcome intents 42 copied 32 counter cap 496024
+PASS pending finish, retired 7 promoted current seal, original proofs, no resend
+PASS ordered 42 business receipts plus both counters after restart
+CASE 9 both handle
+PostgreSQL 17.12 (Debian 17.12-0+deb13u1) on x86_64-pc-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit
+fsync on synchronous_commit on
+PostgreSQL 17.12 (Debian 17.12-0+deb13u1) on x86_64-pc-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit
+fsync on synchronous_commit on
+PASS coupled both 9 handle 4 FX cents 0 bookings 2 order 1 AI dispatch 1 publications 0 finish RecordedOutcome intents 42 copied 32 counter cap 496024
+PASS pending finish, retired 8 promoted current seal, original proofs, no resend
+PASS ordered 42 business receipts plus both counters after restart
+CASE 9 both process
+PostgreSQL 17.12 (Debian 17.12-0+deb13u1) on x86_64-pc-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit
+fsync on synchronous_commit on
+PostgreSQL 17.12 (Debian 17.12-0+deb13u1) on x86_64-pc-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit
+fsync on synchronous_commit on
+PASS coupled both 9 process 4 FX cents 0 bookings 2 order 1 AI dispatch 1 publications 0 finish RecordedOutcome intents 42 copied 32 counter cap 496024
+PASS pending finish, retired 8 promoted current seal, original proofs, no resend
+PASS ordered 42 business receipts plus both counters after restart
+CASE 10 normal handle
+PostgreSQL 17.12 (Debian 17.12-0+deb13u1) on x86_64-pc-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit
+fsync on synchronous_commit on
+PostgreSQL 17.12 (Debian 17.12-0+deb13u1) on x86_64-pc-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit
+fsync on synchronous_commit on
+PASS coupled normal 10 handle 8 FX cents 110300 bookings 2 order 1 AI dispatch 1 publications 1 finish LostAuthority intents 42 copied 32 counter cap 496024
+PASS pending finish, retired 7 promoted current seal, original proofs, no resend
+PASS ordered 42 business receipts plus both counters after restart
+CASE 10 normal process
+PostgreSQL 17.12 (Debian 17.12-0+deb13u1) on x86_64-pc-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit
+fsync on synchronous_commit on
+PostgreSQL 17.12 (Debian 17.12-0+deb13u1) on x86_64-pc-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit
+fsync on synchronous_commit on
+PASS coupled normal 10 process 8 FX cents 110300 bookings 2 order 1 AI dispatch 1 publications 1 finish LostAuthority intents 42 copied 32 counter cap 496024
+PASS pending finish, retired 7 promoted current seal, original proofs, no resend
+PASS ordered 42 business receipts plus both counters after restart
+CASE 10 release handle
+PostgreSQL 17.12 (Debian 17.12-0+deb13u1) on x86_64-pc-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit
+fsync on synchronous_commit on
+PostgreSQL 17.12 (Debian 17.12-0+deb13u1) on x86_64-pc-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit
+fsync on synchronous_commit on
+PASS coupled release 10 handle 8 FX cents 0 bookings 2 order 1 AI dispatch 1 publications 1 finish LostAuthority intents 42 copied 32 counter cap 496024
+PASS pending finish, retired 8 promoted current seal, original proofs, no resend
+PASS ordered 42 business receipts plus both counters after restart
+CASE 10 release process
+PostgreSQL 17.12 (Debian 17.12-0+deb13u1) on x86_64-pc-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit
+fsync on synchronous_commit on
+PostgreSQL 17.12 (Debian 17.12-0+deb13u1) on x86_64-pc-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit
+fsync on synchronous_commit on
+PASS coupled release 10 process 8 FX cents 0 bookings 2 order 1 AI dispatch 1 publications 1 finish LostAuthority intents 42 copied 32 counter cap 496024
+PASS pending finish, retired 8 promoted current seal, original proofs, no resend
+PASS ordered 42 business receipts plus both counters after restart
+CASE 10 refuse handle
+PostgreSQL 17.12 (Debian 17.12-0+deb13u1) on x86_64-pc-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit
+fsync on synchronous_commit on
+PostgreSQL 17.12 (Debian 17.12-0+deb13u1) on x86_64-pc-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit
+fsync on synchronous_commit on
+PASS coupled refuse 10 handle 8 FX cents 110300 bookings 2 order 1 AI dispatch 1 publications 0 finish LostAuthority intents 42 copied 32 counter cap 496024
+PASS pending finish, retired 7 promoted current seal, original proofs, no resend
+PASS ordered 42 business receipts plus both counters after restart
+CASE 10 refuse process
+PostgreSQL 17.12 (Debian 17.12-0+deb13u1) on x86_64-pc-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit
+fsync on synchronous_commit on
+PostgreSQL 17.12 (Debian 17.12-0+deb13u1) on x86_64-pc-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit
+fsync on synchronous_commit on
+PASS coupled refuse 10 process 8 FX cents 110300 bookings 2 order 1 AI dispatch 1 publications 0 finish LostAuthority intents 42 copied 32 counter cap 496024
+PASS pending finish, retired 7 promoted current seal, original proofs, no resend
+PASS ordered 42 business receipts plus both counters after restart
+CASE 10 both handle
+PostgreSQL 17.12 (Debian 17.12-0+deb13u1) on x86_64-pc-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit
+fsync on synchronous_commit on
+PostgreSQL 17.12 (Debian 17.12-0+deb13u1) on x86_64-pc-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit
+fsync on synchronous_commit on
+PASS coupled both 10 handle 8 FX cents 0 bookings 2 order 1 AI dispatch 1 publications 0 finish LostAuthority intents 42 copied 32 counter cap 496024
+PASS pending finish, retired 8 promoted current seal, original proofs, no resend
+PASS ordered 42 business receipts plus both counters after restart
+CASE 10 both process
+PostgreSQL 17.12 (Debian 17.12-0+deb13u1) on x86_64-pc-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit
+fsync on synchronous_commit on
+PostgreSQL 17.12 (Debian 17.12-0+deb13u1) on x86_64-pc-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit
+fsync on synchronous_commit on
+PASS coupled both 10 process 8 FX cents 0 bookings 2 order 1 AI dispatch 1 publications 0 finish LostAuthority intents 42 copied 32 counter cap 496024
+PASS pending finish, retired 8 promoted current seal, original proofs, no resend
+PASS ordered 42 business receipts plus both counters after restart
