@@ -7,3 +7,5 @@ Run `verification/review-app.sh` from the repository root. It builds a source di
 Run `stack test` for the engine regressions, ledger and seven recorded recovery schedules. Run `verification/negative.sh` for the compile-time boundary tests. The [Quint instructions](../../verification/quint/README.md) reproduce the model checks.
 
 For durable workers, the host supplies stable identities, retained intent and an effect interpreter. The [worker guide](../../research/synaphe-v0.8.18/WORKER.md) describes the contracts and limits. Concrete database adapters and the fenced receiver can be explored in the [qualification archive](../../research/README.md).
+
+For adapter authors, the same source-distribution check builds a separate append-only driver and exercises the shared conformance laws. The [runtime trace mapping](../../verification/quint/README.md#replay-against-the-public-engine) shows how the public interfaces handle repeated decisions, worker takeover and delayed packets.

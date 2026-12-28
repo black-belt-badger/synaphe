@@ -1,4 +1,4 @@
-module RecoverySpec (spec) where
+module RecoverySpec (spec, schedules, Event(..), Worker(..), Receiver(..)) where
 
 import Data.List (delete, intercalate, sort)
 import Data.Traversable (mapAccumM)
@@ -100,19 +100,22 @@ replay name receiver events expectedWrites = it name $ do
         pure (writes final, header : render initial : rows)
   observed `shouldBe` Right (expectedWrites, lines fixture)
 
-spec :: Spec
-spec = describe "Quint approval and recovery traces" $ do
+schedules :: [(String, Receiver, [Event], Int)]
+schedules =
   let start = [Approve, Commit, Claim Alice]
       takeover = [Claim Bob, Send Bob, Deliver Bob, Finish Bob]
       lostReply = start ++ [Send Alice, Deliver Alice, Crash Alice] ++ takeover
       late = start ++ [Send Alice, Crash Alice] ++ takeover ++ [Deliver Alice]
-  replay "Denied" Keyed [Deny, Approve] 0
-  replay "Retry" Keyed
-    [ Approve, Approve, Commit, Claim Alice, Send Alice, Approve, Deny
-    , Deliver Alice, Finish Alice, Approve
-    ] 1
-  replay "BeforeSend" Plain (start ++ [Crash Alice] ++ takeover) 1
-  replay "Plain" Plain lostReply 2
-  replay "Keyed" Keyed lostReply 1
-  replay "LatePlain" Plain late 2
-  replay "LateKeyed" Keyed late 1
+  in [ ("Denied", Keyed, [Deny, Approve], 0)
+     , ("Retry", Keyed, [Approve, Approve, Commit, Claim Alice, Send Alice, Approve, Deny,
+                         Deliver Alice, Finish Alice, Approve], 1)
+     , ("BeforeSend", Plain, start ++ [Crash Alice] ++ takeover, 1)
+     , ("Plain", Plain, lostReply, 2)
+     , ("Keyed", Keyed, lostReply, 1)
+     , ("LatePlain", Plain, late, 2)
+     , ("LateKeyed", Keyed, late, 1)
+     ]
+
+spec :: Spec
+spec = describe "Quint approval and recovery traces" $
+  mapM_ (\(name, receiver, events, writesExpected) -> replay name receiver events writesExpected) schedules

@@ -11,6 +11,22 @@ The [keyed trace](fixtures/Keyed.tsv) ends with two sends and one write.
 The receiver must commit the effect and remember the stable business key in
 one transaction. It keeps that receipt for every retry and delayed delivery.
 
+## Replay against the public engine
+
+`stack test` runs both the independent transition model and [the runtime caller](../../test/EngineRecoverySpec.hs) over the same seven schedules. Each runner compares all eight fields at the initial state and after every event with the committed TSV. The runtime caller uses the public in-memory store, signal inbox, conditional commit, worker leases and dispatch callback.
+
+| Quint event | Runtime operation or observation |
+| --- | --- |
+| Approve or deny | Admit the decision under one immutable message key and drive the workflow. Read the resulting decision from the run. A repeated message returns its receipt. A conflicting payload leaves the first decision in force. |
+| Commit | Claim the ready publication effect to create its outbox row. A competing proposal prepared at the same revision must reload. |
+| Claim and send | Acquire a lease, then enter its dispatch callback. Capture the effect ID and publication payload in a controlled transport. |
+| Crash | Drop the held lease or report an unknown transport outcome, discard the relay continuation and advance the authority clock through lease expiry. The test keeps the authoritative store and any queued packet. |
+| Deliver and finish | Apply a queued packet at the receiver. Release the live callback with an acknowledgement on Finish. The engine's Delivered row represents transport completion. Business writes are counted separately at the receiver. |
+
+The trace key names run 7, its publish effect and the immutable draft revision. Plain and keyed receivers both see the same stable identity. The plain receiver is a deliberate counterexample to the declared retry contract. CI substitutes it for the keyed receiver and requires the keyed fixture to detect the extra write. Late packets can still reach either receiver after a different relay finishes.
+
+Run `verification/review-app.sh` for the [external driver](../external-driver/Main.hs) against a freshly unpacked root source distribution. Its independent append-only backend runs the shared storage conformance suite, including reopen, competing commits, retained receipts and lost acknowledgements. These tests cover authority restart separately from the worker crashes in the seven schedules. A host must retain exact request bytes and stable IDs, supervise workers, and reconcile uncertain external outcomes using receiver evidence or a supported stable-key retry. The [worker guide](../../research/synaphe-v0.8.18/WORKER.md) describes the contract.
+
 ## Reproduce from a clean checkout
 
 Use Bash, Node.js 24 (tested with 24.22.3), npm, jq 1.7, JDK 21 and the
