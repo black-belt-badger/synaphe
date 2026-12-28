@@ -113,3 +113,5 @@ These are finite models and a test interpreter. The separate
 [v0.8.18 experiments](../../research/synaphe-v0.8.18/V018.md) exercise actual
 local stores and deterministic receivers. A provider must establish its own
 atomic receipt and retention guarantees before relying on the keyed result.
+
+[Bound response replay](../binding/README.md) projects the R3 occupied-ordinal counterexample into a shared schedule for an independent Haskell ledger, the storage worker and SQLite. Run `npm run verify -- binding` for its safety invariant and two failing controls.

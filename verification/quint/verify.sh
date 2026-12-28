@@ -8,7 +8,8 @@ export QUINT_HOME="${QUINT_HOME:-$PWD/.quint}"
 case "${1:-all}" in
   all) out=results ;;
   comparison) out=results/comparison ;;
-  *) echo "Usage: npm run verify [-- comparison]" >&2; exit 2 ;;
+  binding) out=results/binding ;;
+  *) echo "Usage: npm run verify [-- comparison|binding]" >&2; exit 2 ;;
 esac
 mkdir -p "$out"
 printf 'module\tstep\tproperty\tresult\tstates-or-transitions\n' > "$out/summary.tsv"
@@ -48,6 +49,13 @@ verify() {
     return 1
   fi
 }
+
+if [[ "${1:-all}" != comparison ]]; then
+  verify BoundReplay step safe holds
+  verify BoundReplay ordinal safe violated
+  verify BoundReplay redispatch safe violated
+fi
+if [[ "${1:-}" == binding ]]; then exit 0; fi
 
 verify Outbox plain atMostOneWrite violated
 verify Outbox step keyedSafe holds

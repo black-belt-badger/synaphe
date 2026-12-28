@@ -12,7 +12,7 @@ fi
 # Isolate runs so a removed or renamed test cannot leave a usable stale trace.
 traces=$(mktemp -d)
 trap 'rm -rf "$traces"' EXIT
-for model in Inbox Deadline Snapshots Recovery Handoff Outbox; do
+for model in Inbox Deadline Snapshots Recovery Handoff Outbox BoundReplay; do
   "$quint" typecheck "$model.qnt"
   "$quint" test "$model.qnt" --backend=typescript --out-itf="$traces/{test}.json"
 done
@@ -38,3 +38,12 @@ for name in Denied Retry BeforeSend Plain Keyed LatePlain LateKeyed; do
     diff -u "fixtures/$name.tsv" "$traces/$name.tsv"
   fi
 done
+
+jq -er 'select(.["#meta"].status == "passed") |
+  .states[].s | [.input,.reply,.models["#bigint"],.writes["#bigint"],.pending] | @tsv' \
+  "$traces/boundScheduleTest.json" > "$traces/BoundReplay.tsv"
+if [[ "${1:-}" == --export ]]; then
+  cp "$traces/BoundReplay.tsv" fixtures/BoundReplay.tsv
+else
+  diff -u fixtures/BoundReplay.tsv "$traces/BoundReplay.tsv"
+fi
