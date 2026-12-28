@@ -27,3 +27,5 @@ jobs:
           cabal-update: false
       - run: stack --system-ghc test
       - run: git diff --exit-code -- synaphe.cabal stack.yaml.lock
+      - run: verification/review-app.sh
+      - run: verification/negative.sh

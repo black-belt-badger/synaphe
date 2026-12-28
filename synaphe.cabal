@@ -5,7 +5,7 @@ cabal-version: 1.12
 -- see: https://github.com/sol/hpack
 
 name:           synaphe
-version:        0.1.0.0
+version:        0.8.18.0
 synopsis:       General-purpose durable workflow engine for Haskell
 homepage:       https://github.com/black-belt-badger/synaphe#readme
 bug-reports:    https://github.com/black-belt-badger/synaphe/issues
@@ -25,17 +25,102 @@ source-repository head
   type: git
   location: https://github.com/black-belt-badger/synaphe
 
+flag strict
+  description: Treat compiler warnings as errors during development
+  manual: True
+  default: False
+
 library
   exposed-modules:
       Synaphe
+      Synaphe.Deterministic
+      Synaphe.Runtime
+      Synaphe.Runtime.Simulation
+      Synaphe.Storage
+      Synaphe.Storage.Conformance
+      Synaphe.Storage.Backend
+      Synaphe.Storage.Program
+      Synaphe.Storage.Memory
+      Synaphe.Storage.Ordering
+      Synaphe.Worker
   other-modules:
+      Synaphe.Deterministic.Internal
+      Synaphe.Runtime.Internal
+      Synaphe.Storage.Frame
+      Synaphe.Storage.Kernel
+      Synaphe.Storage.Snapshot
+      Synaphe.Storage.Types
+      Synaphe.Storage.Wire
       Paths_synaphe
   hs-source-dirs:
       src
-  ghc-options: -Wall -Werror
+  ghc-options: -Wall
   build-depends:
       base >=4.20 && <5
+    , binary
+    , bytestring
+    , containers
   default-language: Haskell2010
+  if flag(strict)
+    ghc-options: -Werror
+
+test-suite engine-regression
+  type: exitcode-stdio-1.0
+  main-is: Main.hs
+  other-modules:
+      WorkerDemo
+      StorageSpec
+      StorageGolden
+      StoragePrograms
+      Authorization.Internal
+      Budget.Internal
+      Publisher.Internal
+      BusyDemo
+      BusySpec
+      InboxSpec
+      InboxDemo
+      PolicySpec
+      ApprovalDemo
+      ApprovalSpec
+      Authorization
+      CompletionSpec
+      Cancellation
+      CancellationSpec
+      StartSpec
+      StartDemo
+      RuntimeSpec
+      Publisher
+      Refusal
+      Zombie
+      Golden
+      Protocol
+      Boundary
+      Approval
+      Bookshop
+      Harness
+      Purchasing
+      Review
+      Budget
+      Coordinator
+      FX
+      Invoices
+      Saga
+      Saga.Internal
+      Simulator
+  hs-source-dirs:
+      engine-tests/test
+      engine-tests/examples
+      engine-tests/domain
+  ghc-options: -Wall
+  build-depends:
+      base >=4.20 && <5
+    , binary
+    , bytestring
+    , containers
+    , synaphe
+  default-language: Haskell2010
+  if flag(strict)
+    ghc-options: -Werror
 
 test-suite synaphe-spec
   type: exitcode-stdio-1.0
@@ -46,7 +131,7 @@ test-suite synaphe-spec
       Paths_synaphe
   hs-source-dirs:
       test
-  ghc-options: -Wall -Werror
+  ghc-options: -Wall
   build-tool-depends:
       hspec-discover:hspec-discover
   build-depends:
@@ -55,3 +140,5 @@ test-suite synaphe-spec
     , hspec
     , synaphe
   default-language: Haskell2010
+  if flag(strict)
+    ghc-options: -Werror

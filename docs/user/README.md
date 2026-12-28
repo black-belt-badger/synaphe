@@ -1,7 +1,9 @@
 # Using Synaphe
 
-Run `stack test` in this checkout to build the engine scaffold and run the ledger example and seven approval and recovery traces. The tests use committed fixtures, so they run without a database or Quint installation. See [the model checks](../../verification/quint/README.md) to reproduce the traces or compare plain and keyed retries.
+The root Haskell package is `synaphe-0.8.18.0`. Define a versioned `Workflow` with pure initialisation and transition functions. A transition returns a decision and its typed effects. The host supplies time, interprets actions and delivers observations.
 
-See the [repository map](../developer/architecture/README.md) for the agent and storage libraries. The [demo application](https://github.com/black-belt-badger/synaphe-demo) lists the planned examples. Each project builds independently while the workflow API is under design.
+Run `verification/review-app.sh` from the repository root. It builds a source distribution and runs a separate [Haskell application](../../examples/review/Main.hs) against the unpacked package in a temporary project. The app reads one draft, waits for a reviewer, restores the recorded history and exercises approval, refusal and duplicate approval. The draft is read once.
 
-For the local FX and AI experiments, follow the [research package instructions](../../research/README.md). They use separate Cabal builds and disposable databases.
+Run `stack test` for the engine regressions, ledger and seven recorded recovery schedules. Run `verification/negative.sh` for the compile-time boundary tests. The [Quint instructions](../../verification/quint/README.md) reproduce the model checks.
+
+For durable workers, the host supplies stable identities, retained intent and an effect interpreter. The [worker guide](../../research/synaphe-v0.8.18/WORKER.md) describes the contracts and limits. Concrete database adapters and the fenced receiver can be explored in the [qualification archive](../../research/README.md).

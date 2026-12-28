@@ -2,8 +2,7 @@
 
 [Qualification results](synaphe-v0.8.18/V018.md) · [Receiver procedure](synaphe-v0.8.18/HANDOFF.md) · [Live runner](synaphe-v0.8.18/acceptance/release18.sh)
 
-This checkout carries the v0.8.18 research candidate separately from the Stack
-scaffold. The cumulative [ZIP](Synaphe-v0.8.18.zip) includes the four new Cabal
+This directory preserves the qualification snapshot of the engine now implemented in the root Stack package. The cumulative [ZIP](Synaphe-v0.8.18.zip) includes the four new Cabal
 source distributions, evidence and all 6,807 members of the verified v0.8.17
 review. The historical implementations and control probes live inside that ZIP.
 No provider credentials, runtime installations or populated stores are required.
